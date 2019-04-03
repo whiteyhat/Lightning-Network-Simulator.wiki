@@ -1,6 +1,6 @@
 ## 1. Overall Architecture
-The design of the lightning network simulation is based on different modules but all of them following an Object-Oriented design. Each module is responsible to provide an essential feaeture during the simulation and the analysis of it. The main modules to be designed were:
-* Analysis module. This included charts and graphs to represent the results of each simulation visually and therefore, reinforce the analysis comparision.
+The design of the lightning network simulation is based on different modules but all of them following an Object-Oriented design. Each module is responsible to provide an essential features during the simulation and the analysis of it. The main modules to be designed were:
+* Analysis module. This included charts and graphs to represent the results of each simulation visually and therefore, reinforce the analysis comparison.
 * Simulation module. This included different subsystems to be developed within this module such as the simulation creation, simulation loading and simulation result.
 * Toolbar module. This included an elaborated list of settings to be applicable to the simulation, including information about the simulation, the program, start, stop or pause the simulation as well as creating or loading a lightning network.
 
@@ -18,8 +18,10 @@ The final design concluded with a relative small sidebar on the right side of th
 Creating an efficient analysis of a lightning network simulation required a visual representation of the data obtained from the simulations results. Hence, I needed to implement a library to display charts and graphs when analysing each simulation. 
 
 There are three main option of analysis:
-1. **Analyse channels.**
-2. **Analyse nodes.**
-3. **Analyse routing.**
+1. **Analyze channels.** When a lightning network simulation is performed after generating a transaction stress test what percentages of channels are congested and what are valid. This analysis is a valid constant to improve the routing mechanism when analysing routing.
+2. **Analyze nodes.** Analyze the entire nodes map status, including balances, channels and transactions.
+3. **Analyze routing.** Analyze the routing mechanism to highlight the selected path to deliver a set of transactions.
 
 ## 3. UML Diagrams
+A UML Class Diagram was a helpful resource to develop the object-oriented development process.
+NEEDS A TEXT DESCRIPTION OF THE RELATIONS IN THE UML CLASS DIAGRAM
