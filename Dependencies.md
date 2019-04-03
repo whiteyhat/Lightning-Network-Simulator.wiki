@@ -1,5 +1,3 @@
-# Dependencies
-
 ## Introduction
 Lightning Network Simulation uses dependencies for the visual representation of the lightning network, testing graphs, json parser and textfield placeholder:
 ## Dependencies list
