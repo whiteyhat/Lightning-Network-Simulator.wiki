@@ -1,6 +1,8 @@
-# Get Started
+# Dependencies
+
+## Introduction
 Lightning Network Simulation uses dependencies for the visual representation of the lightning network, testing graphs, json parser and textfield placeholder:
-## Dependencies
+## Dependencies list
 
 * [Junit 4.12](https://junit.org/junit4/): JUnit is a simple framework to write repeatable tests. It is an instance of the xUnit architecture for unit testing frameworks.
 
