@@ -17,10 +17,18 @@ The final design concluded with a relative small sidebar on the right side of th
 ### 2.2. Analysis tool
 Creating an efficient analysis of a lightning network simulation required a visual representation of the data obtained from the simulations results. Hence, I needed to implement a library to display charts and graphs when analysing each simulation. 
 
+When a lightning network is successfully loaded and ready to analyze, channel capacities and node balances can be modified to create a different test case scenario. There a visual element to differentiate between channel capacities and node balances should be implemented. My initial design included colours and sizes to represent these modifications.
+
+1. Set node balances. There are three option to set the balances.
+* Low: Random amount between 0 and 200. Nodes are highlighted with red colour to represent the low balance as a visual warning.
+* Medium: Random amount between 200 and 600. Nodes are highlighted with orange colour to represent the medium balance as a visual warning.
+* High: Random amount above 600. Nodes are highlighted with green colour to represent the high balance as a visual warning.
+
 There are three main option of analysis:
 1. **Analyze channels.** When a lightning network simulation is performed after generating a transaction stress test what percentages of channels are congested and what are valid. This analysis is a valid constant to improve the routing mechanism when analysing routing.
 2. **Analyze nodes.** Analyze the entire nodes map status, including balances, channels and transactions.
 3. **Analyze routing.** Analyze the routing mechanism to highlight the selected path to deliver a set of transactions.
+
 
 ## 3. UML Diagrams
 A UML Class Diagram was a helpful resource to develop the object-oriented development process.
