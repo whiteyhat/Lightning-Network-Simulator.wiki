@@ -44,5 +44,5 @@ There are three main option of analysis:
 
 ## 3. UML Diagrams
 A UML Class Diagram was a helpful resource to develop the object-oriented development process.
-![UML Class Diagram](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/UML-Class-Diagram.png)
+![UML Class Diagram](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/Diagrams/UML-Class-Diagram.png)
 NEEDS A TEXT DESCRIPTION OF THE RELATIONS IN THE UML CLASS DIAGRAM
