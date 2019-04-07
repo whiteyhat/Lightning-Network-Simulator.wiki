@@ -42,17 +42,19 @@ Creating an efficient analysis of a lightning network simulation required a visu
 
 When a lightning network is successfully loaded and ready to analyze, channel capacities and node balances can be modified to create a different test case scenario. There a visual element to differentiate between channel capacities and node balances should be implemented. My initial design included colours and sizes to represent these modifications.
 
-1. **Set node balances**. There are three option to visually represent the node balances:
-* **Low**: Random amount between 0 and 200. Nodes are highlighted with red colour to represent the low balance as a visual warning.
-* **Medium**: Random amount between 200 and 600. Nodes are highlighted with orange colour to represent the medium balance as a visual warning.
-* **High**: Random amount above 600. Nodes are highlighted with green colour to represent the high balance as a visual warning.
+#### 2.2.1 Start a Simulation
+Starting a lightning network simulation requires a visual representation of the network topology. By making use of the colours and channel sizes, I should be able to represent the lightning network intuitively. I decide to create a draft for the visual distinction of node balances. Initially, it should be three options to visually represent the channel capacities. The measures used are subject to change.
+* **Low**: Random balance between 0 and 200. Nodes are highlighted with red colour to represent the low balance as a visual warning.
+* **Medium**: Random balance between 200 and 600. Nodes are highlighted with orange colour to represent the medium balance as a visual warning.
+* **High**: Random balance above 600. Nodes are highlighted with green colour to represent the high balance as a visual warning.
 
-2. Set Channel Capacities. There are seven option to visually represent the channel capacities.
+Following a similar approach, I decide to generate a different draft for the visual distinction of channel capacities. The measures used are subject to change. Initially, it should be seven options to visually represent the channel capacities. The measures used are subject to change.
 * Low channel capacities. Channels which capacities are between 0 and 40. It has a single size.
 * Medium channel capacities. Channels which capacities are between 40 and 70. These channels have 3 incremental sizes varying from each channel capacity in amounts of 10 to represent an extra width.
 * High channel capacities. Channels which capacities are above 70. These channels have 3 incremental sizes varying from each channel capacity in amounts of 10 to represent an extra width.
-#### 2.2.1 Start a Simulation
 ![Simulation start](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/start.png)
+
+
 
 #### 2.2.2 Simulation is finished
 ![Simulation end](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/end.png)
