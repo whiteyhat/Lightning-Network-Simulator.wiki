@@ -5,29 +5,29 @@ The design of the lightning network simulation is based on different modules but
 * Toolbar module. This included an elaborated list of settings to be applicable to the simulation, including information about the simulation, the program, start, stop or pause the simulation as well as creating or loading a lightning network.
 
 ## 2. Sketches and Mockups
+### 2.1 Simulation tool
 The simulation tool required a GUI to be developed before creating/loading any simulation. Prior to this stage, mock-ups of each desktop application page were required to proceed with the design process of the lightning network simulator tool. 
 
 I used [MarvelApp](https://marvelapp.com), a web application tool to generate sketches and mockups for my desktop application screens. This speeded up the development process focused on a pre-generated design for each screen.
 
+#### 2.1.1 Welcome Screen
 ![Initial Screen](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/welcome.png)
-
-### 2.1 Initial Screen
 The initial should contain a welcome message with brief information about the project features, the problem exposed and the proposed solution. A toolbar at the top of the desktop application should be always accessible and visible. Within this toolbar should be 4 main sections to interact with the Lightning Simulation Tool.
 1. **File**. In this section should be available options for loading, saving, exporting and creating lightning networks.
 2. **Edit**. In this section should be available options to manage the simulations such as starting the simulation and modifying the network topology to simulate different scenarios for analysis.
 3. **Analyze**. In this section should be available options to visually represent results obtained by the simulation tests. It should include charts and graphs so the simulation results can be easily interpreted and stored locally.
 4. **Help**. In this section should be available options for guidance, including a brief introduction to The Lightning Network, a contact point as well as an access point to the GitHub repository, where additional documentation and a wiki is available.
 
-![Simulation load](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/create.png)
-![Simulation create](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/load.png)
-
-### 2.2 Simulation tool
 I needed an intuitive General User Interface to represent complex interaction and network behaviours in the easiest way possible. Thus, the initial draft design for the simulation tool occupied the entire frame of the desktop application, attracting the entire attention to the simulation behaviour. The interaction from the user to the simulation was made by the toolbar, which is represented on the top of the frame, as a standard for desktop applications.
 
-The final design concluded with a relative small sidebar on the right side of the frame was minimal information about the network configuration settings were displayed to the user, such as network balance, transactions or congested channels.
+#### 2.1.2 Create a Lightning Network
 
-![Simulation start](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/start.png)
-![Simulation end](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/end.png)
+![Simulation create](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/create.png)
+
+#### 2.1.3 Load a Lightning Network
+![Simulation load](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/load.png)
+
+The final design concluded with a relative small sidebar on the right side of the frame was minimal information about the network configuration settings were displayed to the user, such as network balance, transactions or congested channels.
 
 ### 2.2. Analysis tool
 Creating an efficient analysis of a lightning network simulation required a visual representation of the data obtained from the simulations results. Hence, I needed to implement a library to display charts and graphs when analysing each simulation. 
@@ -43,6 +43,12 @@ When a lightning network is successfully loaded and ready to analyze, channel ca
 * Low channel capacities. Channels which capacities are between 0 and 40. It has a single size.
 * Medium channel capacities. Channels which capacities are between 40 and 70. These channels have 3 incremental sizes varying from each channel capacity in amounts of 10 to represent an extra width.
 * High channel capacities. Channels which capacities are above 70. These channels have 3 incremental sizes varying from each channel capacity in amounts of 10 to represent an extra width.
+#### 2.2.1 Start a Simulation
+![Simulation start](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/start.png)
+
+#### 2.2.2 Simulation is finished
+![Simulation end](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/end.png)
+
 
 There are three main option of analysis:
 1. **Analyze channels.** When a lightning network simulation is performed after generating a transaction stress test what percentages of channels are congested and what are valid. This analysis is a valid constant to improve the routing mechanism when analysing routing.
