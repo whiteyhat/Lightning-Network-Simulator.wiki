@@ -5,8 +5,8 @@ This repository is a majors dissertation project for Aberystwyth University. The
 
 ## Current state
 
-* GUI: Stable ✅
-* Routing: In development
+* Simulation tool: Stable ✅
+* Analysis tool: In development
 
 ## How it works: ##
 
