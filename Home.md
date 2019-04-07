@@ -5,7 +5,7 @@ This repository is a majors dissertation project for Aberystwyth University. The
 
 ## Current state
 
-* GUI: In development
+* GUI: Stable ✅
 * Routing: In development
 
 ## How it works: ##
