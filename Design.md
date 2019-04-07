@@ -23,8 +23,8 @@ I needed an intuitive General User Interface to represent complex interaction an
 
 #### 2.1.2 Create a Lightning Network
 Creating a Lightning Network should be as intuitive as possible. Therefore, I focused on delivering a minimalist design with the minimum options to quickly create a network topology. The initial draft included a 5 input options, which were network size, number of channels, the range of channel capacities, range of channel fees and range of node balances. However, this could potentially become an issue for the average user without previous knowledge of The Lightning Network protocol. Thus, the next iteration design I reduced the input option from 5 to 2:
-* Network size. The number of member nodes in the lightning network.
-* Number of channels per node. The average number of channels for each member node in the lightning network.
+* **Network size**. The number of member nodes in the lightning network.
+* **Number of channels per node**. The average number of channels for each member node in the lightning network.
 
 As part of a minimalistic and intuitive design approach. I included the variations of the network topology such as the channel capacities, fees and the node balances within the analysis module once the lightning network topology is created or loaded on the simulator.
 
