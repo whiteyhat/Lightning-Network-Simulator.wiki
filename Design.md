@@ -31,6 +31,8 @@ As part of a minimalistic and intuitive design approach. I included the variatio
 ![Simulation create](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/create.png)
 
 #### 2.1.3 Load a Lightning Network
+Loading a lightning network is quick since the lightning network simulator is a desktop application when the user clicks on loading a native file explorer should appear to click on the JSON file which contains a lightning network configuration.
+
 ![Simulation load](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/load.png)
 
 The final design concluded with a relative small sidebar on the right side of the frame was minimal information about the network configuration settings were displayed to the user, such as network balance, transactions or congested channels.
@@ -65,4 +67,4 @@ There are three main option of analysis:
 ## 3. UML Diagrams
 A UML Class Diagram was a helpful resource to develop the object-oriented development process.
 ![UML Class Diagram](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/Diagrams/UML-Class-Diagram.png)
-NEEDS A TEXT DESCRIPTION OF THE RELATIONS IN THE UML CLASS DIAGRAM
+NEEDS A TEXT DESCRIPTION OF THE RELATIONS IN THE UML CLASS DIAGRAM. THIS UML CLASS DIAGRAM IS TEMPORARY AS THE CODE IS SUBJECT TO A HEAVY REFACTORING PROCESS
