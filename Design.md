@@ -11,8 +11,9 @@ The simulation tool required a GUI to be developed before creating/loading any s
 I used [MarvelApp](https://marvelapp.com), a web application tool to generate sketches and mockups for my desktop application screens. This speeded up the development process focused on a pre-generated design for each screen.
 
 #### 2.1.1 Welcome Screen
+The welcome screen should contain a welcome message with brief information about the project features, the problem exposed and the proposed solution.
 ![Initial Screen](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/welcome.png)
-The initial should contain a welcome message with brief information about the project features, the problem exposed and the proposed solution. A toolbar at the top of the desktop application should be always accessible and visible. Within this toolbar should be 4 main sections to interact with the Lightning Simulation Tool.
+A toolbar at the top of the desktop application should be always accessible and visible. Within this toolbar should be 4 main sections to interact with the Lightning Simulation Tool.
 1. **File**. In this section should be available options for loading, saving, exporting and creating lightning networks.
 2. **Edit**. In this section should be available options to manage the simulations such as starting the simulation and modifying the network topology to simulate different scenarios for analysis.
 3. **Analyze**. In this section should be available options to visually represent results obtained by the simulation tests. It should include charts and graphs so the simulation results can be easily interpreted and stored locally.
@@ -21,6 +22,11 @@ The initial should contain a welcome message with brief information about the pr
 I needed an intuitive General User Interface to represent complex interaction and network behaviours in the easiest way possible. Thus, the initial draft design for the simulation tool occupied the entire frame of the desktop application, attracting the entire attention to the simulation behaviour. The interaction from the user to the simulation was made by the toolbar, which is represented on the top of the frame, as a standard for desktop applications.
 
 #### 2.1.2 Create a Lightning Network
+Creating a Lightning Network should be as intuitive as possible. Therefore, I focused on delivering a minimalist design with the minimum options to quickly create a network topology. The initial draft included a 5 input options, which were network size, number of channels, the range of channel capacities, range of channel fees and range of node balances. However, this could potentially become an issue for the average user without previous knowledge of The Lightning Network protocol. Thus, the next iteration design I reduced the input option from 5 to 2:
+* Network size. The number of member nodes in the lightning network.
+* Number of channels per node. The average number of channels for each member node in the lightning network.
+
+As part of a minimalistic and intuitive design approach. I included the variations of the network topology such as the channel capacities, fees and the node balances within the analysis module once the lightning network topology is created or loaded on the simulator.
 
 ![Simulation create](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/create.png)
 
