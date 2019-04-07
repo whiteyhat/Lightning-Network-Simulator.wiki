@@ -49,18 +49,20 @@ Starting a lightning network simulation requires a visual representation of the 
 * **High**: Random balance above 600. Nodes are highlighted with green colour to represent the high balance as a visual warning.
 
 Following a similar approach, I decide to generate a different draft for the visual distinction of channel capacities. The measures used are subject to change. Initially, it should be seven options to visually represent the channel capacities. The measures used are subject to change.
-* Low channel capacities. Channels which capacities are between 0 and 40. It has a single size.
-* Medium channel capacities. Channels which capacities are between 40 and 70. These channels have 3 incremental sizes varying from each channel capacity in amounts of 10 to represent an extra width.
-* High channel capacities. Channels which capacities are above 70. These channels have 3 incremental sizes varying from each channel capacity in amounts of 10 to represent an extra width.
+* **Low**. Channels which capacities are between 0 and 40. It has a single size.
+* **Medium**. Channels which capacities are between 40 and 70. These channels have 3 incremental sizes varying from each channel capacity in amounts of 10 to represent an extra width.
+* **High**. Channels which capacities are above 70. These channels have 3 incremental sizes varying from each channel capacity in amounts of 10 to represent an extra width.
+
 ![Simulation start](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/start.png)
 
 
 
 #### 2.2.2 Simulation is finished
+When the simulation has concluded by performing a standard stress test, nodes and channels should be visually represented following the design rules described above. When a channel is congested, becoming useless in the network should be visually removed from the simulation tool.
 ![Simulation end](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/end.png)
 
 
-There are three main option of analysis:
+There are three main options of analysis:
 1. **Analyze channels.** When a lightning network simulation is performed after generating a transaction stress test what percentages of channels are congested and what are valid. This analysis is a valid constant to improve the routing mechanism when analysing routing.
 2. **Analyze nodes.** Analyze the entire nodes map status, including balances, channels and transactions.
 3. **Analyze routing.** Analyze the routing mechanism to highlight the selected path to deliver a set of transactions.
