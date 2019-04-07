@@ -1,5 +1,5 @@
 ## 1. Overall Architecture
-The design of the lightning network simulation is based on different modules but all of them following an Object-Oriented design. Each module is responsible to provide an essential features during the simulation and the analysis of it. The main modules to be designed were:
+The design of the lightning network simulation is based on different modules but all of them following an Object-Oriented design. Each module is responsible to provide essential features during the simulation and the analysis of it. The main modules to be designed were:
 * Analysis module. This included charts and graphs to represent the results of each simulation visually and therefore, reinforce the analysis comparison.
 * Simulation module. This included different subsystems to be developed within this module such as the simulation creation, simulation loading and simulation result.
 * Toolbar module. This included an elaborated list of settings to be applicable to the simulation, including information about the simulation, the program, start, stop or pause the simulation as well as creating or loading a lightning network.
@@ -8,6 +8,8 @@ The design of the lightning network simulation is based on different modules but
 The simulation tool required a GUI to be developed before creating/loading any simulation. Prior to this stage, mock-ups of each desktop application page were required to proceed with the design process of the lightning network simulator tool. 
 
 I used [MarvelApp](https://marvelapp.com), a web application tool to generate sketches and mockups for my desktop application screens. This speeded up the development process focused on a pre-generated design for each screen.
+
+![Initial Screen](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/welcome.png)
 
 ### 2.1 Initial Screen
 The initial should contain a welcome message with brief information about the project features, the problem exposed and the proposed solution. A toolbar at the top of the desktop application should be always accessible and visible. Within this toolbar should be 4 main sections to interact with the Lightning Simulation Tool.
