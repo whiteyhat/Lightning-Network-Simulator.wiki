@@ -19,19 +19,24 @@ The simulation tool takes assumptions over the network status and the underlying
 * Analyse, compare and propose a solution(s) to improve the current routing mechanism.
 
 ## Background
-1.1	Background
 My interest in networks started in 2015 when I first read about Bitcoin. Since then, I have always been researching in my free time whenever I had a chance. During the beginning of summer 2018, I found a solution to the famous Bitcoin scalability problem, called lightning network. I read the Lightning Network paper from Joseph Poon and Thaddeus Dryja and jumped into practice. 
 
 I created a lightning progressive web application focused on micro-transaction for games. While doing this personal project I was self-learning skills about web development and distributed off-chain networks. Nowadays, what started as a personal project to implement an application lightning network protocol became a for-profit venture and a gaming reference in the Bitcoin industry.
 
 My passion and enthusiasm about the lightning network protocol brought me to contribute to the lightning development and adoption by contributing to proposed solutions such as LNURL-RFC, a bech32-encoded HTTPS query string to leverage the power of lightning network clients.
 
-## Analysis
+### Analysis
 Bitcoin is a peer-to-peer decentralised cash system. With no central point of control/failure, it uses a proof of work consensus mechanism to avoid the double spent issue and the Byzantine general problem. Transactions are stored in the bitcoin network in the format of blocks. To be confirmed, a block is completed when reaches 10mb. When a block is completed is sealed with a timestamp from its parent block and a new block is generated, creating a blockchain. The maximum transaction processing capacity is 7 transactions per second.
 
 The block size limit resulted in a bottleneck effect, creating an increased transaction fee and delayed processing of transactions. The lightning network protocol emerges as a proposal to overcome these technological barriers.
 
-# Process
+The Lighting Network protocol drastically improves the performance of distributed ledger technologies for censorship-resistant payment systems like Bitcoin by conducting each transaction through payment links in the network off-chain, while such payment links remain on-chain. A standard on-chain Bitcoin transference is transmitted, verified and stored by all the node members of the network. 
+
+Lightning Network architecture is based on bidirectional payment links which connect the member nodes of the network. This connection allows to send and receive transaction off-chain, without the need to transmit, verify and store the transaction on-chain. These payment links are commonly known as channels and leverage the power of blockchains to enable unlimited cheap, fast transactions.
+
+In a lightning network, channels are similar to digital tubes where payments can be processed. These transactable links between nodes in a lightning network have a capacity, which stands for the maximum transactable unit that can be transferred through a channel. Therefore, a transaction with a recipient higher than the channel capacity would fail. Unlike other digital and distributed payment systems, lightning requires an inbound capacity to receive funds. Inbound capacity is acquired when other nodes (preferably well connected to the network) open channels to your node. The inbound capacity is the result of the sum of all the channel capacities which are open to your node.
+
+### Process
 The development process model used to develop the Lightning Network Simulation was FDD (Feature-Driven development). Initially, I created an overall model containing notes that concluded as a feature list divided into sets and subject areas. The main subject areas were:
 
 * Simulation tool
