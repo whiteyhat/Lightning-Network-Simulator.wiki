@@ -37,7 +37,7 @@ Lightning Network architecture is based on bidirectional payment links which con
 In a lightning network, channels are similar to digital tubes where payments can be processed. These transactable links between nodes in a lightning network have a capacity, which stands for the maximum transactable unit that can be transferred through a channel. Therefore, a transaction with a recipient higher than the channel capacity would fail. Unlike other digital and distributed payment systems, lightning requires an inbound capacity to receive funds. Inbound capacity is acquired when other nodes (preferably well connected to the network) open channels to your node. The inbound capacity is the result of the sum of all the channel capacities which are open to your node.
 
 ### Process
-The development process model used to develop the Lightning Network Simulation was FDD (Feature-Driven development). Initially, I created an overall model containing notes that concluded as a feature list divided into sets and subject areas. The main subject areas were:
+The development process model used to develop the Lightning Network Simulation was FDD (Feature-Driven development) in conjunction with Kanban. Initially, I created an overall model containing notes that concluded as a feature list divided into sets and subject areas. Then, for each different feature, I created a kanban board with subtasks to identify easier possible solutions and improve the continuous development of each subject. The main subject areas were:
 
 * Simulation tool
 * Lightning Network
@@ -45,6 +45,8 @@ The development process model used to develop the Lightning Network Simulation w
 * Routing 
 
 The simulation tool subject was composed of UI components to enhance intuitive user experience. The Lightning network subject had the minimum requirements to simulation a realistic behaviour of the protocol using the simulation tool. Analysis and comparison of the Lightning Network Simulation had UI elements to display charts, graphs and statistics about the behaviour and topology of the simulation. The routing subject included a minimum replication of the current model to route transaction using a similar implementation of the Gateway Border Algorithm and a proposal routing solution(s) to overcome the friction with the current model. 
+
+I used [Taiga](https://taiga.io/), a project management platform for agile development based on simplicity. I could easily create boards with each subject and elaborate subtasks. It also provided me with tools to run sprints to have an agile project iteration. During the development process, I was running sprints of 1 week of length for each feature development. 
 
 
 
