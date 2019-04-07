@@ -1,8 +1,8 @@
 ## 1. Overall Architecture
 The design of the lightning network simulation is based on different modules but all of them following an Object-Oriented design. Each module is responsible to provide essential features during the simulation and the analysis of it. The main modules to be designed were:
-* Analysis module. This included charts and graphs to represent the results of each simulation visually and therefore, reinforce the analysis comparison.
-* Simulation module. This included different subsystems to be developed within this module such as the simulation creation, simulation loading and simulation result.
-* Toolbar module. This included an elaborated list of settings to be applicable to the simulation, including information about the simulation, the program, start, stop or pause the simulation as well as creating or loading a lightning network.
+* **Analysis module**. This included charts and graphs to represent the results of each simulation visually and therefore, reinforce the analysis comparison.
+* **Simulation module**. This included different subsystems to be developed within this module such as the simulation creation, simulation loading and simulation result.
+* **Toolbar module**. This included an elaborated list of settings to be applicable to the simulation, including information about the simulation, the program, start, stop or pause the simulation as well as creating or loading a lightning network.
 
 ## 2. Sketches and Mockups
 ### 2.1 Simulation tool
