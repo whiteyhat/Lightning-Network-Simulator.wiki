@@ -1,4 +1,4 @@
-[1] Satoshi Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System", [https://bitcoin.org/bitcoin.pdf](https://bitcoin.org/bitcoin.pdf) ,2010
+[1] Satoshi Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System", [https://bitcoin.org/bitcoin.pdf](https://bitcoin.org/bitcoin.pdf), 2010
 
 [2] Joseph Poon & Thaddeus Dryja, “The Bitcoin Lightning Network”, [ https://lightning.network/lightning-network-paper.pdf]( https://lightning.network/lightning-network-paper.pdf), January 14, 2016
 
