@@ -42,6 +42,7 @@ The final model for the network map was based on replicating oriented architectu
 ### 1.2.2 Reading the JSON network map
 The network map is object-oriented friendly, this allowed me to easily create the required object to recreate the lightning network simulation. 
 
+![Reading method pseudocode](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/master/Simulation/src/main/resources/Diagrams/Reading-pseudocode.png)
 
 The accuracy of the reading function was challenging to achieve since it was based on for loops. As an example, the logic behind the function was: 
 1. For each transaction of each node in the network map creates an ArrayList of transactions. 
