@@ -67,8 +67,25 @@ There are three main options of analysis:
 2. **Analyze nodes.** Analyze the entire nodes map status, including balances, channels and transactions.
 3. **Analyze routing.** Analyze the routing mechanism to highlight the selected path to deliver a set of transactions.
 
+## 3. Design Specification
+The architectural design consists of a modular, object-oriented approach to enable a dynamic development process using agile tools while having a flexible integration for alternative solutions, such as different methods to optimize routing mechanisms or displaying network behaviours.
 
-## 3. UML Diagrams
+### 3.1 Simulation Tool
+The simulation tool should cover the minimum viable features to display, simulate and create a network in the most frictionless way possible. Hence, a general user interface should be created based on the following design specifications:
+* Creating a lightning network. The creation of a lightning network must be done by writing a network map which contains the network model including nodes, channels and transactions. The network model should be in an object-oriented language such as JSON.
+* Loading a lightning network. The loading of a lightning network must be achieved by using a network map which by reading the network model.
+* Exporting a lightning network. The exporting process of the lightning network simulations and results must be done by writing a network map which contains the network model including simulations results, nodes, channels and transactions. The network model should be in an object-oriented language such as JSON.
+* Displaying a lightning network. The displaying process of the lightning network simulation must be achieved using an interactive graph able to meet the simulation criteria. 
+* Routing transaction in a lightning network.
+
+### 3.1 Analysis Tool
+The analysis tool should cover the minimum viable features to manage the simulation inputs, simulate stress tests and display outputs from the simulation in the most frictionless way possible. Hence, the use of interactive charts and graphs as well as tools to meet the analysis criteria.
+
+* Analyzing a lightning network. The analysis process of the lightning network simulation must be done using data outputs gathered from the simulation. The use of graphs and charts to visually represent simulation results are a plus.
+* Analyzing a lightning network. The analysis process of the lightning network simulation must be done using data outputs gathered from the simulation. The use of graphs and charts to visually represent simulation results are a plus.
+
+
+## 4. UML Diagrams
 A UML Class Diagram was a helpful resource to develop the object-oriented development process.
 ![UML Class Diagram](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/Diagrams/UML-Class-Diagram.png)
 NEEDS A TEXT DESCRIPTION OF THE RELATIONS IN THE UML CLASS DIAGRAM. THIS UML CLASS DIAGRAM IS TEMPORARY AS THE CODE IS SUBJECT TO A HEAVY REFACTORING PROCESS
