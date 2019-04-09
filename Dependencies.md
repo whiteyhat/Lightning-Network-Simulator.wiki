@@ -1,5 +1,5 @@
 ## Introduction
-Lightning Network Simulation uses dependencies for the visual representation of the lightning network, testing graphs, json parser and textfield placeholder:
+Lightning Network Simulation uses dependencies for the visual representation of the lightning network, image optimizer testing graphs, JSON parser and text field placeholder:
 ## Dependencies list
 
 * [Junit 4.12](https://junit.org/junit4/): JUnit is a simple framework to write repeatable tests. It is an instance of the xUnit architecture for unit testing frameworks.
@@ -9,3 +9,5 @@ Lightning Network Simulation uses dependencies for the visual representation of 
 * [Json-simple](https://code.google.com/archive/p/json-simple/): JSON.simple is a simple Java toolkit for JSON to encode or decode JSON text.
 
 * [MxGraph](https://jgraph.github.io/mxgraph/): Diagramming library that enables interactive graph and charting applications to be quickly created.
+
+* [ImgBot](https://imgbot.net/): A GitHub app that optimizes images sizes without affecting quality.
