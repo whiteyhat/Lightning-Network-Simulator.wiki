@@ -112,7 +112,7 @@ The toolbar should contain options to manage and interact with the simulation at
 2. **Edit**. In this section should be available options to manage the simulations such as starting the simulation and modifying the network topology to simulate different scenarios for analysis.
 3. **Analyze**. In this section should be available options to visually represent results obtained by the simulation tests. It should include charts and graphs so the simulation results can be easily interpreted and stored locally.
 4. **Help**. In this section should be available options for guidance, including a brief introduction to The Lightning Network, a contact point as well as an access point to the GitHub repository, where additional documentation and a wiki is available.
-
+![Toolbar](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/master/Simulation/src/main/resources/Diagrams/Toolbar-Diagram.png)
 
 ## 4. UML Diagrams
 A UML Class Diagram was a helpful resource to develop the object-oriented development process.
