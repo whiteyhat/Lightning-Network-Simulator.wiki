@@ -5,7 +5,7 @@ List of technical terms used in the documentation.
 * **Convenient channel**. Online channel well connected and with high inbound and outbound capacity. 
 * **Channel capacity**. Maximum transactable balance from a channel
 * **AMP**. Atomic Multi-Path routing. Split a transaction and route it through different channels.
-* **ANT**. Ant Routing algorithm for Lightning Network. Routing mechanism proposal. All nodes in the network contribute equally to path searching. The algorithm is inspired by ant path searching algorithms.
+* **ANT**. Ant Routing algorithm for Lightning Network. All nodes in the network contribute equally to path searching. The algorithm is inspired by ant path searching algorithms.
 * **Inbound capacity**. Maximum balance a node can receive.
 * **Outbound capacity**. Maximum balance a node can transact.
 * **Routing**. Ability to route a transaction from one node to another. Routing a transaction may include a fee.
