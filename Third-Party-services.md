@@ -18,5 +18,3 @@ Lightning Network Simulation uses dependencies for the visual representation of 
 * [GitHub](https://github.com/): A web-based hosting service for version control using Git.
 
 * [Marvel](https://marvelapp.com/): A web application tool to generate sketches and mockups for designer and developers.
-
-* [Taiga](https://marvelapp.com/): A project management platform for agile development based on simplicity.
