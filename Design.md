@@ -13,11 +13,6 @@ I used [MarvelApp](https://marvelapp.com), a web application tool to generate sk
 #### 2.1.1 Welcome Screen
 The welcome screen should contain a welcome message with brief information about the project features, the problem exposed and the proposed solution.
 ![Initial Screen](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/welcome.png)
-A toolbar at the top of the desktop application should be always accessible and visible. Within this toolbar should be 4 main sections to interact with the Lightning Simulation Tool.
-1. **File**. In this section should be available options for loading, saving, exporting and creating lightning networks.
-2. **Edit**. In this section should be available options to manage the simulations such as starting the simulation and modifying the network topology to simulate different scenarios for analysis.
-3. **Analyze**. In this section should be available options to visually represent results obtained by the simulation tests. It should include charts and graphs so the simulation results can be easily interpreted and stored locally.
-4. **Help**. In this section should be available options for guidance, including a brief introduction to The Lightning Network, a contact point as well as an access point to the GitHub repository, where additional documentation and a wiki is available.
 
 I needed an intuitive General User Interface to represent complex interaction and network behaviours in the easiest way possible. Thus, the initial draft design for the simulation tool occupied the entire frame of the desktop application, attracting the entire attention to the simulation behaviour. The interaction from the user to the simulation was made by the toolbar, which is represented on the top of the frame, as a standard for desktop applications.
 
@@ -110,6 +105,13 @@ The analysis tool should cover the minimum viable features to manage the simulat
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Network Balance**. The wealth of the entire simulated network.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Network Size**. The number of nodes in the simulated network
+
+### 3.3 Toolbar
+The toolbar should contain options to manage and interact with the simulation at any time. At the top of the desktop application should be always accessible and visible. The design specification to manipulate the simulation is divided into 4 tool types:
+1. **File**. In this section should be available options for loading, saving, exporting and creating lightning networks.
+2. **Edit**. In this section should be available options to manage the simulations such as starting the simulation and modifying the network topology to simulate different scenarios for analysis.
+3. **Analyze**. In this section should be available options to visually represent results obtained by the simulation tests. It should include charts and graphs so the simulation results can be easily interpreted and stored locally.
+4. **Help**. In this section should be available options for guidance, including a brief introduction to The Lightning Network, a contact point as well as an access point to the GitHub repository, where additional documentation and a wiki is available.
 
 
 ## 4. UML Diagrams
