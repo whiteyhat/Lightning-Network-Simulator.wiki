@@ -72,17 +72,26 @@ The architectural design consists of a modular, object-oriented approach to enab
 
 ### 3.1 Simulation Tool
 The simulation tool should cover the minimum viable features to display, simulate and create a network in the most frictionless way possible. Hence, a general user interface should be created based on the following design specifications:
-* Creating a lightning network. The creation of a lightning network must be done by writing a network map which contains the network model including nodes, channels and transactions. The network model should be in an object-oriented language such as JSON.
-* Loading a lightning network. The loading of a lightning network must be achieved by using a network map which by reading the network model.
-* Exporting a lightning network. The exporting process of the lightning network simulations and results must be done by writing a network map which contains the network model including simulations results, nodes, channels and transactions. The network model should be in an object-oriented language such as JSON.
-* Displaying a lightning network. The displaying process of the lightning network simulation must be achieved using an interactive graph able to meet the simulation criteria. 
-* Routing transaction in a lightning network.
+1. Creating a lightning network. The creation of a lightning network must be done by writing a network map which contains the network model including nodes, channels and transactions. The network model should be in an object-oriented language such as JSON.
+2. Loading a lightning network. The loading of a lightning network must be achieved by using a network map which by reading the network model.
+3. Displaying a lightning network. The displaying process of the lightning network simulation must be achieved using an interactive graph able to meet the simulation criteria. 
+4. Routing transaction in a lightning network.
 
 ### 3.1 Analysis Tool
 The analysis tool should cover the minimum viable features to manage the simulation inputs, simulate stress tests and display outputs from the simulation in the most frictionless way possible. Hence, the use of interactive charts and graphs as well as tools to meet the analysis criteria.
 
-* Analyzing a lightning network. The analysis process of the lightning network simulation must be done using data outputs gathered from the simulation. The use of graphs and charts to visually represent simulation results are a plus.
-* Analyzing a lightning network. The analysis process of the lightning network simulation must be done using data outputs gathered from the simulation. The use of graphs and charts to visually represent simulation results are a plus.
+1. Running a simulation. The simulation process of the lightning network simulation must be done by displaying the lightning network from the data inputs obtained from the network map to create a transaction stress test. This stress test consists of creating one-hop and multi-hop transactions until node balances reach zero or channel capacities reach the maximum consequently becoming congested. The GUI must be updated constantly when a transaction is sent to show interactivity within the simulation. On each GUI update, channel capacities and node balance labels should be updated as well as the visual representation of them should meet the design criteria. Alternatively, when a channel is congested due to a maximum capacity reach, it should disappear from the general user interface.
+2. Managing simulation inputs. The inputs management process of the lightning network simulation must be delivered to instantly modify channel capacities and node balances. In order to offer a wide range of different network topology behaviours, the channel capacities and node balances should have 3 inputs each, low balances/capacities, medium balances/capacities and high balances/capacities.
+3. Exporting a lightning network. The exporting process of the lightning network simulations and results must be done by writing a network map which contains the network model including simulations results, nodes, channels and transactions. The network model should be in an object-oriented language such as JSON.
+4. Displaying simulation results. The results obtained from running a lightning network simulation must be displayed in the right sidebar within the main GUI, as described in the design criteria. The main result outputs from the simulation are:
+* Transactions. The number of transactions successfully sent in the simulated lightning network.
+* Failed transactions. The Number of failed transactions in the simulated network.
+* Hops. The number of hops successfully taken during the multi-hop stress test in the simulated lightning network.
+* Fees. The number of fees successfully raised for using channels during each hop.
+* Channels. The number of active channels in the simulated network.
+* Congested Channels. The number of congested channels in the simulated network.
+* Network Balance. The wealth of the entire simulated network.
+* Network Size. The number of nodes in the simulated network
 
 
 ## 4. UML Diagrams
