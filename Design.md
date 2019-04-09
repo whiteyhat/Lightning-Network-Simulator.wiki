@@ -63,35 +63,46 @@ When the simulation has concluded by performing a standard stress test, nodes an
 
 
 There are three main options of analysis:
-1. **Analyze channels.** When a lightning network simulation is performed after generating a transaction stress test what percentages of channels are congested and what are valid. This analysis is a valid constant to improve the routing mechanism when analysing routing.
+1. **Analyze channels.** When a lightning network simulation is performed after generating a transaction stress test what percentages of channels are congested and what are valid. This analysis is a valid constant to improve the routing mechanism when analyzing routing.
 2. **Analyze nodes.** Analyze the entire nodes map status, including balances, channels and transactions.
 3. **Analyze routing.** Analyze the routing mechanism to highlight the selected path to deliver a set of transactions.
 
 ## 3. Design Specification
-The architectural design consists of a modular, object-oriented approach to enable a dynamic development process using agile tools while having a flexible integration for alternative solutions, such as different methods to optimize routing mechanisms or displaying network behaviours.
+The architectural design consists of a modular, object-oriented approach to enable a dynamic development process using agile tools while having a flexible integration for alternative solutions, such as different methods to optimize routing mechanisms or displaying network behaviors.
 
 ### 3.1 Simulation Tool
-The simulation tool should cover the minimum viable features to display, simulate and create a network in the most frictionless way possible. Hence, a general user interface should be created based on the following design specifications:
-1. Creating a lightning network. The creation of a lightning network must be done by writing a network map which contains the network model including nodes, channels and transactions. The network model should be in an object-oriented language such as JSON.
-2. Loading a lightning network. The loading of a lightning network must be achieved by using a network map which by reading the network model.
-3. Displaying a lightning network. The displaying process of the lightning network simulation must be achieved using an interactive graph able to meet the simulation criteria. 
-4. Routing transaction in a lightning network.
+The simulation tool should cover the minimum viable features to display, simulate stress tests, provide routing mechanisms for one-hop and multi-hop transactions and create a network in the most frictionless way possible. Hence, a general user interface should be created based on the following design specifications:
+1. Creating and loading a lightning network. The creation of a lightning network must be done by writing a network map which contains the network model including nodes, channels and transactions. The loading process is reading such map network to create the required objects to display the simulation in the GUI. The network model should be in an object-oriented language such as JSON. 
+2. Displaying a lightning network. The displaying process of the lightning network simulation must be achieved using an interactive graph able to meet the simulation criteria. Third party libraries to deliver this design specification such as MxGpraph, Swing and JGraphX are suitable to provide this criteria.
+3. Running a simulation. The simulation process of the lightning network simulation must be done by displaying the lightning network from the data inputs obtained from the network map to create a transaction stress test. This stress test consists of creating one-hop and multi-hop transactions until node balances reach zero or channel capacities reach the maximum consequently becoming congested. The GUI must be updated constantly when a transaction is sent to show interactivity within the simulation. On each GUI update, channel capacities and node balance labels should be updated as well as the visual representation of them should meet the design criteria. Alternatively, when a channel is congested due to a maximum capacity reach, it should disappear from the general user interface.
+5. Routing transaction in a lightning network. There are two types of routing mechanisms involved in the lightning network simulation to send and receive transactions:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Direct Transactions**. Transactions which go from node A to node B through a channel created by node A pointing to node B which recipient amount is below the channel capacity.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Routed Transactions**. Transactions which go from node A to node C through a channel or grouped channels created by node B pointing to node B which recipient amount is below the channel capacity. Forming a one-hop routed transaction in the following manner A-B-C. Since node B is routing a transaction from A to C through its channel, node B can add a fee for routing transactions.
 
 ### 3.1 Analysis Tool
-The analysis tool should cover the minimum viable features to manage the simulation inputs, simulate stress tests and display outputs from the simulation in the most frictionless way possible. Hence, the use of interactive charts and graphs as well as tools to meet the analysis criteria.
+The analysis tool should cover the minimum viable features to manage the simulation inputs and display outputs from the simulation in the most frictionless way possible. Hence, the use of interactive charts and graphs as well as tools to meet the analysis criteria.
 
-1. Running a simulation. The simulation process of the lightning network simulation must be done by displaying the lightning network from the data inputs obtained from the network map to create a transaction stress test. This stress test consists of creating one-hop and multi-hop transactions until node balances reach zero or channel capacities reach the maximum consequently becoming congested. The GUI must be updated constantly when a transaction is sent to show interactivity within the simulation. On each GUI update, channel capacities and node balance labels should be updated as well as the visual representation of them should meet the design criteria. Alternatively, when a channel is congested due to a maximum capacity reach, it should disappear from the general user interface.
-2. Managing simulation inputs. The inputs management process of the lightning network simulation must be delivered to instantly modify channel capacities and node balances. In order to offer a wide range of different network topology behaviours, the channel capacities and node balances should have 3 inputs each, low balances/capacities, medium balances/capacities and high balances/capacities.
-3. Exporting a lightning network. The exporting process of the lightning network simulations and results must be done by writing a network map which contains the network model including simulations results, nodes, channels and transactions. The network model should be in an object-oriented language such as JSON.
-4. Displaying simulation results. The results obtained from running a lightning network simulation must be displayed in the right sidebar within the main GUI, as described in the design criteria. The main result outputs from the simulation are:
-* Transactions. The number of transactions successfully sent in the simulated lightning network.
-* Failed transactions. The Number of failed transactions in the simulated network.
-* Hops. The number of hops successfully taken during the multi-hop stress test in the simulated lightning network.
-* Fees. The number of fees successfully raised for using channels during each hop.
-* Channels. The number of active channels in the simulated network.
-* Congested Channels. The number of congested channels in the simulated network.
-* Network Balance. The wealth of the entire simulated network.
-* Network Size. The number of nodes in the simulated network
+1. Managing simulation inputs. The inputs management process of the lightning network simulation must be delivered to instantly modify channel capacities and node balances. In order to offer a wide range of different network topology behaviors, the channel capacities and node balances should have 3 inputs each, low balances/capacities, medium balances/capacities and high balances/capacities.
+2. Exporting a lightning network. The exporting process of the lightning network simulations and results must be done by writing a network map which contains the network model including simulations results, nodes, channels and transactions. The network model should be in an object-oriented language such as JSON.
+3. Displaying simulation results. The results obtained from running a lightning network simulation must be displayed in the right sidebar within the main GUI, as described in the design criteria. The main result outputs from the simulation are:
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Transactions**. The number of transactions successfully sent in the simulated lightning network.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Failed transactions**. The Number of failed transactions in the simulated network.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Hops**. The number of hops successfully taken during the multi-hop stress test in the simulated lightning network.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Fees**. The number of fees successfully raised for using channels during each hop.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Channels**. The number of active channels in the simulated network.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Congested Channels**. The number of congested channels in the simulated network.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Network Balance**. The wealth of the entire simulated network.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Network Size**. The number of nodes in the simulated network
 
 
 ## 4. UML Diagrams
