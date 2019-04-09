@@ -43,7 +43,7 @@ Creating an efficient analysis of a lightning network simulation required a visu
 When a lightning network is successfully loaded and ready to analyze, channel capacities and node balances can be modified to create a different test case scenario. There a visual element to differentiate between channel capacities and node balances should be implemented. My initial design included colours and sizes to represent these modifications.
 
 #### 2.2.1 Start a Simulation
-Starting a lightning network simulation requires a visual representation of the network topology. By making use of the colours and channel sizes, I should be able to represent the lightning network intuitively. I decide to create a draft for the visual distinction of node balances. Initially, it should be three options to visually represent the channel capacities. The measures used are subject to change.
+Starting a lightning network simulation requires a visual representation of the network topology. By making use of the colours and channel sizes, I should be able to represent the lightning network intuitively. I decided to create a draft for the visual distinction of node balances. Initially, it should be three options to visually represent the channel capacities. The measures used are subject to change.
 * **Low**: Random balance between 0 and 200. Nodes are highlighted with red colour to represent the low balance as a visual warning.
 * **Medium**: Random balance between 200 and 600. Nodes are highlighted with orange colour to represent the medium balance as a visual warning.
 * **High**: Random balance above 600. Nodes are highlighted with green colour to represent the high balance as a visual warning.
@@ -68,18 +68,22 @@ There are three main options of analysis:
 3. **Analyze routing.** Analyze the routing mechanism to highlight the selected path to deliver a set of transactions.
 
 ## 3. Design Specification
-The architectural design consists of a modular, object-oriented approach to enable a dynamic development process using agile tools while having a flexible integration for alternative solutions, such as different methods to optimize routing mechanisms or displaying network behaviors.
+The architectural design consists of a modular, object-oriented approach to enable a dynamic development process using agile tools while having a flexible integration for alternative solutions, such as different methods to optimize routing mechanisms or displaying network behaviours.
 
 ### 3.1 Simulation Tool
 The simulation tool should cover the minimum viable features to display, simulate stress tests, provide routing mechanisms for one-hop and multi-hop transactions and create a network in the most frictionless way possible. Hence, a general user interface should be created based on the following design specifications:
 1. Creating and loading a lightning network. The creation of a lightning network must be done by writing a network map which contains the network model including nodes, channels and transactions. The loading process is reading such map network to create the required objects to display the simulation in the GUI. The network model should be in an object-oriented language such as JSON. 
-2. Displaying a lightning network. The displaying process of the lightning network simulation must be achieved using an interactive graph able to meet the simulation criteria. Third party libraries to deliver this design specification such as MxGpraph, Swing and JGraphX are suitable to provide this criteria.
+2. Displaying a lightning network. The displaying process of the lightning network simulation must be achieved using an interactive graph able to meet the simulation criteria. Third party libraries to deliver this design specification such as MxGpraph, Swing and JGraphX are suitable to provide this criterion.
 3. Running a simulation. The simulation process of the lightning network simulation must be done by displaying the lightning network from the data inputs obtained from the network map to create a transaction stress test. This stress test consists of creating one-hop and multi-hop transactions until node balances reach zero or channel capacities reach the maximum consequently becoming congested. The GUI must be updated constantly when a transaction is sent to show interactivity within the simulation. On each GUI update, channel capacities and node balance labels should be updated as well as the visual representation of them should meet the design criteria. Alternatively, when a channel is congested due to a maximum capacity reach, it should disappear from the general user interface.
 5. Routing transaction in a lightning network. There are two types of routing mechanisms involved in the lightning network simulation to send and receive transactions:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Direct Transactions**. Transactions which go from node A to node B through a channel created by node A pointing to node B which recipient amount is below the channel capacity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Routed Transactions**. Transactions which go from node A to node C through a channel or grouped channels created by node B pointing to node B which recipient amount is below the channel capacity. Forming a one-hop routed transaction in the following manner A-B-C. Since node B is routing a transaction from A to C through its channel, node B can add a fee for routing transactions.
+
+![Pseudocode Diagram](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/Diagrams/routing-presudocode.png)
+
+The routing mechanism must be delivered to allow the generation of transactions seamlessly during the stress test simulation. Hence, the design specification should be as indicated in the visual pseudocode representation.
 
 ### 3.1 Analysis Tool
 The analysis tool should cover the minimum viable features to manage the simulation inputs and display outputs from the simulation in the most frictionless way possible. Hence, the use of interactive charts and graphs as well as tools to meet the analysis criteria.
