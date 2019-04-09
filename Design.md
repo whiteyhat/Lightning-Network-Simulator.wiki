@@ -83,7 +83,7 @@ The simulation tool should cover the minimum viable features to display, simulat
 
 ![Pseudocode Diagram](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/Diagrams/routing-presudocode.png)
 
-The routing mechanism must be delivered to allow the generation of transactions seamlessly during the stress test simulation. Hence, the design specification should be as indicated in the visual pseudocode representation.
+The routing mechanism must be delivered to allow the generation of transactions seamlessly during the stress test simulation. Hence, the design specification should be as indicated in the visual pseudocode representation. All of the nodes should be stored in a data structure to, later on, check if there is a direct channel to the destination node in a random transaction. If there is a direct connection then, proceed with the transaction at no cost, however, if there is not a direct channel but there are open channels, check the other channels to find a route to the destination node iteratively. When a list of possible routes is obtained, then check the most optimum path by selecting the cheapest route over the shortest path, and here is where the analysis of the lightning network simulation starts.
 
 ### 3.1 Analysis Tool
 The analysis tool should cover the minimum viable features to manage the simulation inputs and display outputs from the simulation in the most frictionless way possible. Hence, the use of interactive charts and graphs as well as tools to meet the analysis criteria.
