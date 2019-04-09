@@ -70,6 +70,8 @@ There are three main options of analysis:
 ## 3. Design Specification
 The architectural design consists of a modular, object-oriented approach to enable a dynamic development process using agile tools while having a flexible integration for alternative solutions, such as different methods to optimize routing mechanisms or displaying network behaviours.
 
+![Pseudocode Diagram](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/Diagrams/running-presudocode.png)
+
 ### 3.1 Simulation Tool
 The simulation tool should cover the minimum viable features to display, simulate stress tests, provide routing mechanisms for one-hop and multi-hop transactions and create a network in the most frictionless way possible. Hence, a general user interface should be created based on the following design specifications:
 1. Creating and loading a lightning network. The creation of a lightning network must be done by writing a network map which contains the network model including nodes, channels and transactions. The loading process is reading such map network to create the required objects to display the simulation in the GUI. The network model should be in an object-oriented language such as JSON. 
@@ -88,7 +90,7 @@ The routing mechanism must be delivered to allow the generation of transactions 
 ### 3.1 Analysis Tool
 The analysis tool should cover the minimum viable features to manage the simulation inputs and display outputs from the simulation in the most frictionless way possible. Hence, the use of interactive charts and graphs as well as tools to meet the analysis criteria.
 
-1. Managing simulation inputs. The inputs management process of the lightning network simulation must be delivered to instantly modify channel capacities and node balances. In order to offer a wide range of different network topology behaviors, the channel capacities and node balances should have 3 inputs each, low balances/capacities, medium balances/capacities and high balances/capacities.
+1. Managing simulation inputs. The inputs management process of the lightning network simulation must be delivered to instantly modify channel capacities and node balances. In order to offer a wide range of different network topology behaviours, the channel capacities and node balances should have 3 inputs each, low balances/capacities, medium balances/capacities and high balances/capacities.
 2. Exporting a lightning network. The exporting process of the lightning network simulations and results must be done by writing a network map which contains the network model including simulations results, nodes, channels and transactions. The network model should be in an object-oriented language such as JSON.
 3. Displaying simulation results. The results obtained from running a lightning network simulation must be displayed in the right sidebar within the main GUI, as described in the design criteria. The main result outputs from the simulation are:
 
@@ -114,3 +116,6 @@ The analysis tool should cover the minimum viable features to manage the simulat
 A UML Class Diagram was a helpful resource to develop the object-oriented development process.
 ![UML Class Diagram](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/Diagrams/UML-Class-Diagram.png)
 NEEDS A TEXT DESCRIPTION OF THE RELATIONS IN THE UML CLASS DIAGRAM. THIS UML CLASS DIAGRAM IS TEMPORARY AS THE CODE IS SUBJECT TO A HEAVY REFACTORING PROCESS
+
+![UML Use Case Diagram](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/master/Simulation/src/main/resources/Diagrams/UML%20Use%20Case%20Diagram.png)
+
