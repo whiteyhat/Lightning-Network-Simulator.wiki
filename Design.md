@@ -28,7 +28,7 @@ As part of a minimalistic and intuitive design approach. I included the variatio
 #### 2.1.3 Load a Lightning Network
 Loading a lightning network is quick since the lightning network simulator is a desktop application when the user clicks on loading a native file explorer should appear to click on the JSON file which contains a lightning network configuration.
 
-![Simulation load](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/mock-ups/load.png)
+![Simulation load](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/master/Simulation/src/main/resources/Diagrams/Reading-pseudocode.png)
 
 The final design concluded with a relative small sidebar on the right side of the frame was minimal information about the network configuration settings were displayed to the user, such as network balance, transactions or congested channels.
 
