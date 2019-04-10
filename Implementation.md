@@ -150,8 +150,8 @@ Additionally, the simulation results can be viewed using interactive charts prov
 
 ### 2.3.1 Simulated time
 During the simulation, events such as transactions or channels congestion happen instantly. However, during the simulation, there is a constant used to analyze the simulation results. This constant is a simulated time which by default depends on the following rules:
-1. Open a channel - 15/20 min.
-2. On-chain transaction - 10/20 min.
-3. Off-chain transaction - Instantly.
+1. **Open a channel** - 10/20 min.
+2. **On-chain transaction** - 10/20 min.
+3. **Off-chain transaction** - Instantly.
 
 These rules are assumptions obtained from the current average time length on-chain in the Bitcoin main network on 10/4/2019 at 21:11. 
