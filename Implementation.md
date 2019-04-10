@@ -110,12 +110,11 @@ if (channel.getCapacity() > 80.0){
 ### 1.3 Starting the simulation
 Once the simulation has been successfully loaded and displayed on top of the simulation tool, when the user clicks on the toolbar in Edit<Start the simulation start creating a transaction stress test. The implementation of this stress test simulation works in the following way. For each node in the loaded network, if it has an active channel, for each of those channels while the capacity is not equal to zero, create transaction of random recipients to random destination nodes. However, if it has congested channels or no channels at all, the transactions stress test cannot create transactions as it means this node is isolated and thus, unreachable in the network.
 
+![Starting the simulation pseudocode](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/master/Simulation/src/main/resources/Diagrams/Start-Simulation.png)
+
 Transactions are stored in a transaction buffer within a class in charge of the traffic generation and the routing mechanism to find optimum paths for transactions (TrafficGenerator.java). 
 
 The simulation components should be updating constantly according to the design specification. Therefore, in order to not affect the global performance of the program, I needed to create a thread object entity to support asynchronous tasks. An issue appeared when the GUI was constantly updating, since the tools I was using to display visual elements for the lightning network simulator were relatively old (Swing), I had to manually remove all of the UI components and add them every time I wanted the simulation tool to graphically update the network.
-
-
-![Starting the simulation pseudocode](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/master/Simulation/src/main/resources/Diagrams/Start-Simulation.png)
 
 ### 1.4 Routing transactions
 When transactions are loaded into a data structure from the traffic generator object, and there is no direct links found in the HashMap used to manage node paths. The routing mechanism iterate over the initial active channels from the sender nodes to fins the neighbour's nodes. Next, it checks the neighbour routes to find a path to the destination node iteratively. If any neighbour node has an active channel to the receiver node it proceeds with the sanity checks. The sanity checks involve:
