@@ -1,15 +1,15 @@
 # Abstract
 
-Bitcoin is an open-sourced peer-to-peer electronic cash system. The maximum transaction capacity is 7 transactions per second on its best-case scenario. This is a relatively low number in comparison with the current transaction processing from commercial standards such as visa, performing 24 000 transactions per second.
+Bitcoin is an open-sourced peer-to-peer electronic cash system. The maximum transaction capacity is seven transactions per second on its best-case scenario. This is a relatively low number in comparison with the current transaction processing from commercial standards such as visa, performing 24 000 transactions per second.
 
 The lightning network protocol emerges as a solution to overcome this problem. The protocol is a second layer protocol to leverage the power of blockchains currencies like Bitcoin. The architecture of the protocol is composed of bidirectional payment channels to allow the creation of microtransactions within the bitcoin network while being off-chain. 
 
-This project is a simulation of the lightning network to showcase the current challenges on the routing mechanisms and address solutions to improve it. As part of the research involved, a qualitative and behavioural analysis of the network topology is performed by simulating different scenarios of the lightning network. Lightning Network Simulation is a desktop application. This simulation tool enables to run simulations of the [Lightning Network Protocol](http://lightning.network/) or any payment channel network with a similar architecture. 
+This project is a simulation of the lightning network to showcase the current challenges on the routing mechanisms and address solutions to improve it. As part of the research involved, a qualitative and behavioural analysis of the network topology is performed by simulating different scenarios of the lightning network. Lightning Network Simulation is a desktop application. This simulation tool enables me to run simulations of the [Lightning Network Protocol](http://lightning.network/) or any payment channel network with a similar architecture. 
 
 # Assumptions
 The simulation tool takes assumptions over the network status and the underlying protocol to allow the creation of lightning network simulations fast, easy and frictionless. Here there are some assumptions:
-1. The underlying protocol exists and therefore, the protocol stack layer is implemented.
-2. The lightning network simulation tool assumes all the nodes in the network are synced. Thus, When creating a lightning network there is no need to wait for the nodes to sync or create channels.
+1. The underlying protocol exists, and therefore, the protocol stack layer is implemented.
+2. The lightning network simulation tool assumes all the nodes in the network are synced. Thus, When creating a lightning network, there is no need to wait for the nodes to sync or create channels.
 
 # Objectives
 * Create a minimum simulation tool able to create, load and save mesh networks.
@@ -21,12 +21,12 @@ The simulation tool takes assumptions over the network status and the underlying
 # Background
 My interest in networks started in 2015 when I first read about Bitcoin. Since then, I have always been researching in my free time whenever I had a chance. During the beginning of summer 2018, I found a solution to the famous Bitcoin scalability problem, called lightning network. I read the Lightning Network paper from Joseph Poon and Thaddeus Dryja and jumped into practice. 
 
-I created a lightning progressive web application focused on micro-transaction for games. While doing this personal project I was self-learning skills about web development and distributed off-chain networks. Nowadays, what started as a personal project to implement an application lightning network protocol became a for-profit venture and a gaming reference in the Bitcoin industry.
+I created a lightning progressive web application focused on micro-transaction for games. While doing this personal project, I was self-learning skills in web development and distributed off-chain networks. Nowadays, what started as a personal project to implement an application lightning network protocol became a for-profit venture and a gaming reference in the Bitcoin industry.
 
 My passion and enthusiasm about the lightning network protocol brought me to contribute to the lightning development and adoption by contributing to proposed solutions such as LNURL-RFC, a bech32-encoded HTTPS query string to leverage the power of lightning network clients.
 
 ## Analysis
-Bitcoin is a peer-to-peer decentralised cash system. With no central point of control/failure, it uses a proof of work consensus mechanism to avoid the double spent issue and the Byzantine general problem. Transactions are stored in the bitcoin network in the format of blocks. To be confirmed, a block is completed when reaches 10mb. When a block is completed is sealed with a timestamp from its parent block and a new block is generated, creating a blockchain. The maximum transaction processing capacity is 7 transactions per second.
+Bitcoin is a peer-to-peer decentralised cash system. With no central point of control/failure, it uses a proof of work consensus mechanism to avoid the double spent issue and the Byzantine general problem. Transactions are stored in the bitcoin network in the format of blocks. To be confirmed, a block is completed when it reaches 10mb. When a block is completed is sealed with a timestamp from its parent block and a new block is generated, creating a blockchain. The maximum transaction processing capacity is seven transactions per second.
 
 The block size limit resulted in a bottleneck effect, creating an increased transaction fee and delayed processing of transactions. The lightning network protocol emerges as a proposal to overcome these technological barriers.
 
@@ -53,10 +53,10 @@ The simulation tool subject was composed of UI components to enhance intuitive u
 I used GitHub Projects for the creation of Kanban project that met my development process needs for agile development and bug testing. Consequently, I created two projects within the repository:
 
 ### Lightning Network Simulator Kanban
-I used this kanban to create, update and delete task boards. Within each task board, I could break down the task into a detailed description, subtasks and requirements to target more efficiently the development process as units. My kanban columns were divided into 3 sections to keep a basic structure:
+I used this kanban to create, update and delete task boards. Within each task board, I could break down the task into a detailed description, subtasks and requirements to target more efficiently the development process as units. My kanban columns were divided into three sections to keep a basic structure:
 1. **To Do**. Tasks or issues that are pending to be done.
 2. **In Progress**. Tasks or issues that are currently in development.
-3. **Done**. Tasks or issue that have been completed and there is a tested evidence of the solution submitted.
+3. **Done**. Tasks or issue that has been completed and there is tested evidence of the solution submitted.
 
 Alternatively, I added labels for each task according to the nature of the task. This allowed maximizing the visualization and management of the process development by filtering the tasks and finding the problem easier to target a possible solution. Some labels used in the kanban board were:
 * **Enhancement**. New feature or request.
@@ -70,11 +70,11 @@ Possible draft solutions where submitted by myself in the format of a pull reque
 Following this approach, I could unlock the potential of my git client within the project. As part of the Feature-Driven development, I had the base branch for the ultimate version of the lightning network simulator and on the other hand branches for each different feature subjected as commented before. This procedure brought a feature singularity in the development process to focus on each branch as a unit, and then, create a pull request once the feature was completed.
 
 ### Sprints
-In GitHub Projects, I added 6 sprints for the agile development process. These 6 iteration were following a exponential strategic. The first sprints were relatively long in comparison with the latest ones, and after an iteration was complete the enxt iteration was shorter. This approach grant me with enough time at the beginning to focus on task completion and implement potential solution while focusing by the end on polishing details and perfecting the tool. 
+In GitHub Projects, I added six sprints for the agile development process. These six iterations were following an exponential strategic. The first sprints were relatively long in comparison with the latest ones, and after an iteration was complete, the next iteration was shorter. This approach grants me enough time, in the beginning, to focus on task completion and implement potential solution while focusing by the end on polishing details and perfecting the tool. 
 
-1. Sprint 0. This sprint was based theoretical and practical tasks. The theoretical side was based on research and problem analysis to find an efficient solutions for the addressed problem. The practical side was focused on build the design specifications including graphic resources, set up the required tools such as the git client or deisng screen sketches meeting the design criteria. The length from this sprint was from 03/01/2019 to 10/02/2019.
+1. **Sprint 0**. This sprint was based on theoretical and practical tasks. The theoretical side was based on research and problem analysis to find an efficient solution for the addressed problem. The practical side was focused on build the design specifications including graphics resources, set up the required tools such as the git client or design screen sketches meeting the design criteria. The length from this sprint was from 03/01/2019 to 10/02/2019.
 
-2. **Sprint 1**. This sprint was based on implementing the main feature subjects from the simulation tool. This included creating, loading, exporting and displaying a network with the minimum viable design requirements to allow a functional service. It also included to build a the toolbar to have an intraction endpoint for the user.  The length from this sprint was from 10/02/2019 to 03/03/2019.
+2. **Sprint 1**. This sprint was based on implementing the main feature subjects from the simulation tool. This included creating, loading, exporting and displaying a network with the minimum viable design requirements to allow a functional service. It also included building the toolbar to have an interaction endpoint for the user.  The length from this sprint was from 10/02/2019 to 03/03/2019.
 
 3. **Sprint 2**. This sprint was based on implementing the main feature subjects from the analysis tool. This included managing the simulation inputs once loaded, implementing the simulated transaction stress tests to simulate the network and a routing mechanism draft to simulate direct and routed transactions. The length from this sprint was from 03/03/2019 to 07/04/2019.
 
@@ -86,9 +86,14 @@ In GitHub Projects, I added 6 sprints for the agile development process. These 6
 
 ## Bug Triage Kanban
 
-This tool in combination with GitHub issues that allows creating issues as soon as they are identified. 
+A bug triage kanban was created to prioritize and triage bugs during the fifth and sixth sprints. This helped me to filter bugs and issues based on severity, risk or frequency.  The columns created for this project were:
+* **High Priority**. Issues or bugs to do with a high priority to be resolved.
+* **Low Priority**. Issues or bugs to do with a low priority to be resolved.
+* **Closed**. Issues or bugs resolved.
 
-Hence, when bugs and issues were found and reported by myself into the GitHub issues, p
-
-
+Additionally, I added labels for each issue according to the nature of the bug. This allowed maximizing the visualization and management of the process development by filtering the issues and finding problems easier to target a possible solution. Some labels used in the bug triage kanban board were:
+* **Invalid**. Sever bug or issue.
+* **Frequent**. Issue or bug with frequency.
+* **Simulation**. Bug or issue from the simulation tool.
+* **Analysis**. Bug or issue from the analysis tool.
 
