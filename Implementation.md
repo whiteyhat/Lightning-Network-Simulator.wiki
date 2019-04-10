@@ -126,4 +126,4 @@ When transactions are loaded into a data structure from the traffic generator ob
 * **Hops**. This check serves to determine the shortest path between the sender node and the receiver node. More hops involve a higher probability to increase transaction costs. A well-connected node will offer convenient routes without involving many hops.
 * **Capacity**. This check serves to determine the availability of the path. If the transaction recipient is higher than the neighbour's channel capacity, the transaction fails and a different routing alternative should be considered such as AMP.
 
-
+# Simulation tool
