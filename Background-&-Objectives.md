@@ -87,13 +87,15 @@ In GitHub Projects, I added six sprints for the agile development process. These
 
 6. **Sprint 5**. This final sprint was based on the completion of the documentation report and details to perfect the project. This last iteration required to do tasks from design, to implementation if needed. The length from this sprint was from 30/04/2019 to 03/05/2019.
 
-## Bug Triage Kanban
+## Defect Triage Kanban
 
-A bug triage kanban was created to prioritize and triage bugs during the fifth and sixth sprints. This helped me to filter bugs and issues based on severity, risk or frequency.  The columns created for this project were:
+A Defect triage kanban was created to prioritize and triage bugs during the fifth and sixth sprints. This helped me to filter bugs and issues based on severity, risk or frequency.  The columns created for this project were:
 * **Needs Triage**. Issue or bug that requires emphasis.
 * **High Priority**. Issue or bug to do with a high priority to be resolved.
 * **Low Priority**. Issue or bug to do with a low priority to be resolved.
 * **Closed**. Issue or bug resolved.
+
+![Screenshot](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/Screenshots/defect-traige-kanban.png)
 
 Additionally, I added labels for each issue according to the nature of the bug. This allowed maximizing the visualization and management of the process development by filtering the issues and finding problems easier to target a possible solution. Some labels used in the bug triage kanban board were:
 * **Caution**. Severe bug or issue.
