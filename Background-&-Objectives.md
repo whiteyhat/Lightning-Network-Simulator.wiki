@@ -25,6 +25,8 @@ I created a lightning progressive web application focused on micro-transaction f
 
 My passion and enthusiasm about the lightning network protocol brought me to contribute to the lightning development and adoption by contributing to proposed solutions such as LNURL-RFC, a bech32-encoded HTTPS query string to leverage the power of lightning network clients.
 
+On the 27th of March of 2019, I had the opportunity to give a talk about the lightning network protocol in [Startupole](https://startupole.eu/). During this talk, I had the pleasure to show and introduce my lightning network simulator. The audience was pleasured with the helpful utility of the project to understand how the lightning network works. A more technical public liked the fact to create simulate lightning networks with different behaviours and properties in a matter of seconds as well as having the opportunity to add theoretical proposed routing mechanisms on top of the simulator to analyze, compare and research.
+
 ## Analysis
 Bitcoin is a peer-to-peer decentralised cash system. With no central point of control/failure, it uses a proof of work consensus mechanism to avoid the double spent issue and the Byzantine general problem. Transactions are stored in the bitcoin network in the format of blocks. To be confirmed, a block is completed when it reaches 10mb. When a block is completed is sealed with a timestamp from its parent block and a new block is generated, creating a blockchain. The maximum transaction processing capacity is seven transactions per second.
 
