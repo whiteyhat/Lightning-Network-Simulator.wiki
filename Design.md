@@ -122,5 +122,5 @@ A UML Class Diagram was a helpful resource to develop the object-oriented develo
 ![UML Class Diagram](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/Diagrams/UML-Class-Diagram.png)
 NEEDS A TEXT DESCRIPTION OF THE RELATIONS IN THE UML CLASS DIAGRAM. THIS UML CLASS DIAGRAM IS TEMPORARY AS THE CODE IS SUBJECT TO A HEAVY REFACTORING PROCESS
 
-![UML Use Case Diagram](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/master/Simulation/src/main/resources/Diagrams/UML%20Use%20Case%20Diagram.png)
+![UML Use Case Diagram](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/master/Simulation/src/main/resources/Diagrams/UML-Use-Case-Diagram.png)
 
