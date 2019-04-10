@@ -1,5 +1,5 @@
 ## 1 Simulation tool
-The implementation of the simulation tool was challenging. I should cover a minimum product viable to create, load, save, update and analyze payment channel based networks. Consequently, I needed an exportable format to work as an internal core to load, save and read the required parameters to display the lightning network. The selected exportable format of my preference was JSON. An object-oriented data exchange language alternative from XML that I was familiar with.
+The implementation of the simulation tool was challenging. I should cover a minimum product viable to create, load, save, update, analyze payment channel based networks, simulate stress tests, provide routing mechanisms direct and routed transactions, change simulation inputs while the simulation is loaded and displayed, Consequently, I needed an exportable format to work as an internal core to load, save and read the required parameters to display the lightning network. The selected exportable format of my preference was JSON. An object-oriented data exchange language alternative from XML that I was familiar with.
 
 ### 1.1 Implementing main object entities
 
@@ -22,7 +22,7 @@ The transaction object contains the following properties:
 
 #### Node
 The node object contains the following properties:
-* **Balance**. An Integer object type that stores the number of units to send transactions. In the lightning network, this unit is measured in satoshis. 1 bitcoin is equal to 1*10000 satoshis.
+* **Balance**. An Integer object type that stores the number of units to send transactions. In the lightning network, this unit is measured in satoshis. One bitcoin is equal to 1*10000 satoshis.
 * **Channels**. An ArrayList object of channels that store channels.
 * **ID**. An Integer object type that stores an identification number. Each ID is unique and is used to find nodes along the network.
 * **Alias**. A String object type that stores a custom alias for the node. The alias is used in the lightning network to customize the node.
@@ -36,14 +36,14 @@ The network model was composed of JSON objects and arrays. In the lightning netw
 The final model for the network map was based on replicating oriented architecture described in lightning network simulator specification design. The three main object entities are written in the same format the objects are created in the program. This implementation radically improves the creation of the JSON network map with the essential information ready to read and load. The final implementation of the network model is displayed below.
 
 ### 1.2 Displaying a lightning network
-Generating a lightning network required to first create a network model. A JSON file containing the information of network configuration. Replicating the same scenario as in the lightning network, where all the nodes share public information about their channels, balances, and more settings. However, transactions remain private. Thus, before creating the network model it was necessary to design the JSON architecture to be object-oriented friendly.
+Generating a lightning network required to first create a network model. A JSON file containing the information of network configuration. Replicating the same scenario as in the lightning network, where all the nodes share public information about their channels, balances, and more settings. However, transactions remain private. Thus, before creating the network model, it was necessary to design the JSON architecture to be object-oriented friendly.
 
-There are 2 methods to create a Lightning Network:
+There are two methods to create a Lightning Network:
 1. **Loading a Network**. Create a lightning network by loading an existing network map which meets the criteria of format (JSON) and architecture syntax (object-oriented). This method read the input from the network map and recreates the network simulation by creating the main entity objects.
-2.  **Creating a new Network**. Create a lightning network by writing a new network model into a map that meets the automatically meets the criteria of format (JSON) and architecture syntax (object-oriented). This method asks 2 inputs for the generation of the network model. The number of nodes is the input to calculate the network size. The number of channels per node is the input to calculate the number of channels per node in the network. When creating a new network model, the channel capacities and node balances are randomly generated. Making a combined network of different individual outputs. The secret seed from the random generation of values is safely stored in the network map when the model is generated. The secret seed is used to reproduce the same values in further analysis to compare and evaluate the network topology, behaviour and results.
+2.  **Creating a new Network**. Create a lightning network by writing a new network model into a map that meets the automatically meets the criteria of format (JSON) and architecture syntax (object-oriented). This method asks two inputs for the generation of the network model. The number of nodes is the input to calculate the network size. The number of channels per node is the input to calculate the number of channels per node in the network. When creating a new network model, the channel capacities and node balances are randomly generated. Making a combined network of different individual outputs. The secret seed from the random generation of values is safely stored in the network map when the model is generated. The secret seed is used to reproduce the same values in further analysis to compare and evaluate the network topology, behaviour and results.
 
 ### 1.2.2 Reading the JSON network map
-The network map is object-oriented friendly, this allowed me to easily create the required object to recreate the lightning network simulation. 
+The network map is object-oriented friendly; this allowed me to easily create the required object to recreate the lightning network simulation. 
 
 ![Reading method pseudocode](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/master/Simulation/src/main/resources/Diagrams/Reading-pseudocode.png)
 
@@ -114,16 +114,30 @@ Once the simulation has been successfully loaded and displayed on top of the sim
 
 Transactions are stored in a transaction buffer within a class in charge of the traffic generation and the routing mechanism to find optimum paths for transactions (TrafficGenerator.java). 
 
-The simulation components should be updating constantly according to the design specification. Therefore, in order to not affect the global performance of the program, I needed to create a thread object entity to support asynchronous tasks. An issue appeared when the GUI was constantly updating, since the tools I was using to display visual elements for the lightning network simulator were relatively old (Swing), I had to manually remove all of the UI components and add them every time I wanted the simulation tool to graphically update the network.
+The simulation components should be updating constantly according to the design specification. Therefore, to not affect the global performance of the program, I needed to create a thread object entity to support asynchronous tasks. An issue appeared when the GUI was continually updating, since the tools I was using to display visual elements for the lightning network simulator were relatively old (Swing), I had to manually remove all of the UI components and add them every time I wanted the simulation tool to graphically update the network.
 
 ### 1.4 Routing transactions
-When transactions are loaded into a data structure from the traffic generator object, and there is no direct links found in the HashMap used to manage node paths. The routing mechanism iterate over the initial active channels from the sender nodes to fins the neighbour's nodes. Next, it checks the neighbour routes to find a path to the destination node iteratively. If any neighbour node has an active channel to the receiver node it proceeds with the sanity checks. The sanity checks involve:
+When transactions are loaded into a data structure from the traffic generator object, and there is no direct links found in the HashMap used to manage node paths. The routing mechanism iterate over the primary active channels from the sender nodes to fins the neighbour's nodes. Next, it checks the neighbour routes to find a path to the destination node iteratively. If any neighbour node has an active channel to the receiver node, it proceeds with the sanity checks. The sanity checks involve:
 
 ![Starting the simulation pseudocode](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/master/Simulation/src/main/resources/Diagrams/Routing.png)
 
 
 * **Fees**. This check serves to determine the cost of the path. Since neighbour nodes can route transactions at a cost. Every route is likely different from the other in term of cost. A convenient channel is a channel with the minimum cost possible.
 * **Hops**. This check serves to determine the shortest path between the sender node and the receiver node. More hops involve a higher probability to increase transaction costs. A well-connected node will offer convenient routes without involving many hops.
-* **Capacity**. This check serves to determine the availability of the path. If the transaction recipient is higher than the neighbour's channel capacity, the transaction fails and a different routing alternative should be considered such as AMP.
+* **Capacity**. This check serves to determine the availability of the path. If the transaction recipient is higher than the neighbour's channel capacity, the transaction fails, and a different routing alternative should be considered such as AMP.
 
-# Simulation tool
+# 2 Analysis tool
+The analysis tool was considerably less challenging than the simulation tool. I should cover a minimum product viable to display the simulation results, export them in a network map and view them by making the use of provided charts. Consequently, I needed to transport the results in the network map using the network data model syntax, including the random generation seed. So when the network is loaded no new random inputs are generated, and there is some consistency to proceed further with the research of the routing mechanism to find optimum paths to deliver transactions.
+
+## 2.1 Managing simulation inputs
+Delivering the management option to modify the network inputs in real-time once the simulation is loaded id being displayed was challenging but less overwhelming that completing the fitness function of routing transactions. I had to be compliant with the design specification to offer a visual distinction in the network topology by increasing or decreasing the channel with in relation to its capacities or adjusting the colour of some simulation UI components.
+
+I implemented a very similar function from the one that draws up the network UI components when the network is loaded in the simulation tool. For all of the node balances and channel balances, I had to establish  3 different ranges to determine the high, medium or low amount. When this ranges and rules were successfully settled then I had to update all of the node balances or channel capacities in the network according to the user input. The user had a direct interaction to manage the network inputs from the toolbar, in the Edit section.
+
+When all of the node balances or channel capacities from the network were updated, all of the simulation UI components should be interactively refreshed without affecting the location of them. When a network is displayed for the first time, all of its UI components are randomly located in a canvas range related to the screen resolution. Hence, I needed to differentiate the first when a network is displayed by making use of a boolean to switch true or false when this happens so I can make the location static to not change when the user is managing the network inputs using the simulation tool.
+
+## 2.2 Exporting a Lightning Network
+According to the design specifications, the exporting process of the lightning network simulation and results must be done by writing a network map which contains the network data model syntax.
+### 2.2.1 Exporting the network
+
+### 2.2.2 Exporting the results
