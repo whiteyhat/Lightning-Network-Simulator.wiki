@@ -90,9 +90,10 @@ In GitHub Projects, I added six sprints for the agile development process. These
 ## Bug Triage Kanban
 
 A bug triage kanban was created to prioritize and triage bugs during the fifth and sixth sprints. This helped me to filter bugs and issues based on severity, risk or frequency.  The columns created for this project were:
-* **High Priority**. Issues or bugs to do with a high priority to be resolved.
-* **Low Priority**. Issues or bugs to do with a low priority to be resolved.
-* **Closed**. Issues or bugs resolved.
+* **Needs Triage**. Issue or bug that requires emphasis.
+* **High Priority**. Issue or bug to do with a high priority to be resolved.
+* **Low Priority**. Issue or bug to do with a low priority to be resolved.
+* **Closed**. Issue or bug resolved.
 
 Additionally, I added labels for each issue according to the nature of the bug. This allowed maximizing the visualization and management of the process development by filtering the issues and finding problems easier to target a possible solution. Some labels used in the bug triage kanban board were:
 * **Caution**. Severe bug or issue.
