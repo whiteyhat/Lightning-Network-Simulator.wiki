@@ -141,5 +141,9 @@ According to the design specifications, the exporting process of the lightning n
 ### 2.2.1 Exporting the network
 Exporting the network is a feature that the simulation tool does by default when a new network is generated. When this happens the network is written by default in a JSON file named `custom.json`. If by any chance when the user creates a network the program would crash or the user local machine shuts down, the network is safely stored. The architecture of the lightning network simulator is designed to prevent corruption or biased simulation results in case of a crash. That is why it writes a network map before loading it on top of the simulation when a network is generated.
 ### 2.2.2 Exporting the results
-When the simulation results are obtained a new object is written into the network map following the network data model syntax. 
-When the simulation has concluded, the results are displayed to the user according to the design specification by using a sidebar in the right side of the lightning network simulator. THe 
+When the simulation results are obtained a new data object is written into the network map following the network data model syntax. This data object named `results` contains the simulation results structured. When the results are exported and loaded into the simulation tool. When the simulated transaction stress test event is reproduced the same outputs are gathered.
+
+## 2.3 Displaying simulation results
+When the simulation has successfully concluded, the results are displayed to the user according to the design specification by using a sidebar in the right side of the lightning network simulator. This frame is within the main simulation frame, it uses a grid layout to composed of 0 rows and 2 columns. The first column is for the result definition and the second column is for the value.
+
+Additionally, the simulation results can be viewed using interactive charts provided by the analysis tool through the toolbar. According to the design criteria, there are 4 different types of interactive chart visualization.
