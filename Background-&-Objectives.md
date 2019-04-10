@@ -58,6 +58,8 @@ I used this kanban to create, update and delete task boards. Within each task bo
 2. **In Progress**. Tasks or issues that are currently in development.
 3. **Done**. Tasks or issue that has been completed and there is tested evidence of the solution submitted.
 
+![Task Kanban Board](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/master/Simulation/src/main/resources/Screenshots/task-kanban.png)
+
 Alternatively, I added labels for each task according to the nature of the task. This allowed maximizing the visualization and management of the process development by filtering the tasks and finding the problem easier to target a possible solution. Some labels used in the kanban board were:
 * **Enhancement**. New feature or request.
 * **Performance**. Improve the current feature.
@@ -95,7 +97,7 @@ A Defect triage kanban was created to prioritize and triage bugs during the fift
 * **Low Priority**. Issue or bug to do with a low priority to be resolved.
 * **Closed**. Issue or bug resolved.
 
-![Screenshot](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/Screenshots/defect-traige-kanban.png)
+![Defect Triage Kanban Board](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/master/Simulation/src/main/resources/Screenshots/defect-triage-kanban.png)
 
 Additionally, I added labels for each issue according to the nature of the bug. This allowed maximizing the visualization and management of the process development by filtering the issues and finding problems easier to target a possible solution. Some labels used in the bug triage kanban board were:
 * **Caution**. Severe bug or issue.
