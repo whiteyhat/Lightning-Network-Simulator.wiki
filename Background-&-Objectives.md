@@ -64,6 +64,9 @@ Alternatively, I added labels for each task according to the nature of the task.
 * **Good first issue**. Good for newcomers.
 * **Simulation**. Feature or request from the simulation tool.
 * **Analysis**. Feature or request from the analysis tool.
+* **Design**. Task from the design specifications.
+* **Documentation**. Task from the analysis tool.
+* **Testing**. Task from the testing specifications.
 
 Possible draft solutions where submitted by myself in the format of a pull request. Once a pull request was submitted and reviewed by me, in some cases, I could improve the solution by updating the pull request. 
 
@@ -92,7 +95,7 @@ A bug triage kanban was created to prioritize and triage bugs during the fifth a
 * **Closed**. Issues or bugs resolved.
 
 Additionally, I added labels for each issue according to the nature of the bug. This allowed maximizing the visualization and management of the process development by filtering the issues and finding problems easier to target a possible solution. Some labels used in the bug triage kanban board were:
-* **Invalid**. Sever bug or issue.
+* **Caution**. Severe bug or issue.
 * **Frequent**. Issue or bug with frequency.
 * **Simulation**. Bug or issue from the simulation tool.
 * **Analysis**. Bug or issue from the analysis tool.
