@@ -139,5 +139,7 @@ When all of the node balances or channel capacities from the network were update
 ## 2.2 Exporting a Lightning Network
 According to the design specifications, the exporting process of the lightning network simulation and results must be done by writing a network map which contains the network data model syntax.
 ### 2.2.1 Exporting the network
-
+Exporting the network is a feature that the simulation tool does by default when a new network is generated. When this happens the network is written by default in a JSON file named `custom.json`. If by any chance when the user creates a network the program would crash or the user local machine shuts down, the network is safely stored. The architecture of the lightning network simulator is designed to prevent corruption or biased simulation results in case of a crash. That is why it writes a network map before loading it on top of the simulation when a network is generated.
 ### 2.2.2 Exporting the results
+When the simulation results are obtained a new object is written into the network map following the network data model syntax. 
+When the simulation has concluded, the results are displayed to the user according to the design specification by using a sidebar in the right side of the lightning network simulator. THe 
