@@ -11,7 +11,7 @@ Testing the lightning network simulation tool was a key process to assert the pe
 Unit testing involves breaking the lightning network simulator into sections and subjecting each piece to a series of tests. The 2 subjects to test are the analysis and simulation tool. 
 
 ## 1.1 Simulation Tool
-According to the design specification, the implementations to test were
+Unit testing was fundamental to determine singular processes in the simulation tool to provide the network map, create, load and simulate a network as well as route transactions through channels.
 
 ### 1.1.1 Create a network map
 Creating a network map involved using the correct network data model syntax to read and write simulation inputs. Thus, I implemented a unit test to assert the expected inputs when creating a network map were equal to the network map outputs once is created. 
@@ -50,11 +50,45 @@ Test code is represented below:
 ### 1.1.3 Route transactions
 
 ## 1.2 Analysis Tool
-According to the design specification, the implementations to test were
+Unit testing was required to determine singular processes in the analysis tool to evaluate the management of simulation inputs as well as the exporting process of the simulation results.
 
 ### 1.2.1 Manage input simulations
+The management of the simulation inputs requires to create, load and display a simulated network. Next, the internal process of managing the simulations inputs is based on updating and saving the network map. Therefore, replace all of the node balances and channel capacities displayed in the simulated network for testing inputs and assert those against the expected outputs when updated.
+
+Test code is represented below:
+```
+@Test public void ManageInputSimulations() {
+		System.out.println("Creating network map using the network data model syntax");
+		NetwrokMapGenerator network = new NetwrokMapGenerator(40, 3);
+		System.out.println("Network Map created");
+		network.createNetwork();
+		System.out.println("Loading network map into the simulation");
+		Load load = new Load();
+		System.out.println("Network loaded into the simulation");
+
+		System.out.println("Displaying simulation");
+		GUI gui = new GUI(load);
+
+		System.out.println("Testing balance inputs from simulation");
+		gui.setBalances(3,3);
+		for (Node n : load.getNodes()) {
+			assertEquals(3, n.getBalance());
+		}
+		System.out.println("Balance inputs tested");
+
+		System.out.println("Testing capacity inputs from simulation");
+		gui.setCapacities(5,5);
+		Double test = 5.0;
+		for (Channel c : load.getChannels()) {
+			assertEquals(test, c.getCapacity());
+		}
+		System.out.println("Capacity inputs tested");
+
+	}
+```
 
 ### 1.2.2 Export simulation results
+
 
 # 2 UI Tests
 UI testing involves checking certain UI components are well positioned, existing or visible. This type of testing was required to check the visibility of some UI components in the lightning network simulation such as channels or nodes.
