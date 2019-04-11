@@ -25,6 +25,8 @@ I created a lightning progressive web application focused on micro-transaction f
 
 My passion and enthusiasm about the lightning network protocol brought me to contribute to the lightning development and adoption by contributing to proposed solutions such as LNURL-RFC, a bech32-encoded HTTPS query string to leverage the power of lightning network clients.
 
+![Introducing Lightning Network Simulator](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/master/Simulation/src/main/resources/Pictures/conference.png)
+
 On the 27th of March of 2019, I had the opportunity to give a talk about the lightning network protocol in [Startupole](https://startupole.eu/). During this talk, I had the pleasure to show and introduce my lightning network simulator. The audience was pleasured with the helpful utility of the project to understand how the lightning network works. A more technical public liked the fact to create simulate lightning networks with different behaviours and properties in a matter of seconds as well as having the opportunity to add theoretical proposed routing mechanisms on top of the simulator to analyze, compare and research.
 
 ## Analysis
