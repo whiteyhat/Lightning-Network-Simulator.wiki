@@ -14,6 +14,20 @@ Unit testing involves breaking the lightning network simulator into sections and
 According to the design specification, the implementations to test were
 
 #### Create a network map
+Creating a network map involved using the correct network data model syntax to read and write simulation inputs. Thus, I implemented a unit test to assert the expected inputs when creating a network map were equal to the network map outputs once is created. 
+
+Test code is represented below:
+```
+        @Test
+	public void createNetworkMap() {
+		NetwrokMapGenerator network = new NetwrokMapGenerator(40, 3);
+		System.out.println("Creating network map using the network data model syntax");
+		network.createNetwork();
+		System.out.println("Network Map created");
+		assertEquals(40, network.getNodeSize());
+		assertEquals(3, network.getChannelsPerNode());
+	} 
+```
 
 #### Create and load a network simulation
 
@@ -40,7 +54,9 @@ UI testing involves checking certain UI components are well positioned, existing
 #### Representation of simulation results 
 
 ## 3 Case Tests
+Case testing involved a specification of the inputs, conditions, and expected results for the testing fields of the lightning network simulator. The type of testing was more slightly more complete and, hence, with a higher degree of complexity to implement and compute than the automated unit or UI tests. 
 
+An excel sheet containing the information about execute conditions, expected results and inputs were used as the test workbench to complete case tests while using the lightning network simulator.
 ### 2.1 Simulation Tool
 
 #### Simulation interactivity
