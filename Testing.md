@@ -1,3 +1,4 @@
+# Introduction
 Testing the lightning network simulation tool was a key process to assert the performance, goodness and conditions of internal functions to deliver a high-quality simulation and analysis tool. The tests implemented in the lightning network simulator are:
 
 #### Automated tests
@@ -131,6 +132,14 @@ The routing accuracy is key to represent the routing efficiency. This test is me
 Case testing was essential to examine in detail the combined processes incorporated in the analysis tool such as the visual representation of the simulation results using interactive charts for further analysis or testing the static preservation of the UI components in the simulation when the network is loaded and its inputs are replaced.
 
 ### 3.2.1 Simulation results using interactive charts
+According to the design specification, representing the simulation results using interactive charts required third party services to provide this feature. The analysis tool provides three different types of interactive charts:
+
+* **Pie charts**. This type of chart is used to visualize and analyze the results of the behaviour of the channels after a network simulation. The interactive element allows the user to interact with the chart when clicking on it.
+
+* **Linear charts**. This type of chart is utilised to visualize and examine the performance outcome of the transaction after a network simulation. The interactive element allows the user to interact with the chart when clicking on it.
+
+* **Scatter plot**. This type of chart is utilised to conceive and measure the behaviour of the network after a  simulation. The interactive element allows the user to interact with the chart when clicking on it.
+
 
 ### 3.2.2 Static update when managing simulation inputs
-
+Updating the thee simulation inputs when the network is loaded and being displayed in the simulation tool takes place statically. The first time the network is displayed, each node is located in a random location within the simulation tool. Since updating requires to refresh the UI simulation components, the initial locations are maintained statically without affecting them when refreshed. 
