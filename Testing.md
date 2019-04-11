@@ -88,32 +88,47 @@ Test code is represented below:
 ```
 
 ### 1.2.2 Export simulation results
+The exporting process is based on updating the network map. In a very similar methodology as the test for the management of the simulation inputs, the exporting process also updates the network map in compliance with the network data model syntax to write a JSON object with the simulation results.
+
+Test code is represented below:
 
 
 # 2 UI Tests
 UI testing involves checking certain UI components are well positioned, existing or visible. This type of testing was required to check the visibility of some UI components in the lightning network simulation such as channels or nodes.
 
 ## 2.1 Simulation Tool
+User Interface testing was fundamental to check the visibility and existence of UI components during the simulation such as vertexes to represent network nodes or edges to express the network channels during the simulation.
 
 ### 2.1.1 Display a network simulation
+Displaying the network simulation requires to generate a network map and loading it on top of the simulation tool. Once loaded the test is based on checking the visibility of the simulation tool in the mainframe.
 
 ### 2.1.1 Toolbar options
+According to the design specification, the toolbar should be always visible at the top of the lightning network simulator. Checking the visibility and the options available at the toolbar is the main UI test.
 
 ## 2.2 Analysis Tool
+User Interface testing was required to check the visibility and existence of UI components during the analysis of the simulation tool.
 
 ### 2.2.1 Representation of simulation results 
+When the lightning network simulation has ended, a frame located at the right side of the simulation tool should exist and be visible. The simulation results are generated after a transaction stress test from network nodes until the node balances or the channel capacities reach zero.
 
 # 3 Case Tests
 Case testing involved a specification of the inputs, conditions, and expected results for the testing fields of the lightning network simulator. The type of testing was more slightly more complete and, hence, with a higher degree of complexity to implement and compute than the automated unit or UI tests. 
 
 An excel sheet containing the information about executing conditions, expected results and inputs were used as the test workbench to complete case tests while using the lightning network simulator.
+
 ## 3.1 Simulation Tool
+Case testing was crucial to check in detail the complex process associated with the simulation tool such as the simulation interactivity when changes happen in the simulation process and the accuracy of the routing mechanism when the transaction stress test takes place.
 
 ### 3.1.1 Simulation interactivity
+This test proves the interactivity of the simulation processes when the lightning network simulation starts. Each node should behave interactively by being able to move it by a drag and drop operation or update the node balance by double-clicking the node form the simulation tool. Channel capacities should also be updated when the network is displayed by double-clicking the channel interactively. 
 
 ### 3.1.2 Routing accuracy
+This test proves the accuracy of the routing mechanism over the simulated network. Different network inputs have different behaviours; a simulated network where nodes are well connected, its channel capacities are low but node balances are relatively high have a different network behaviour than a simulated network where nodes are barely connected, its channel capacities and node balances are high.
+
+The routing accuracy is key to represent the routing efficiency. This test is measured against other simulated networks with to analyze, compare and research different behaviours of the fitness function; the routing function.
 
 ## 3.2 Analysis Tool
+Case testing was essential to examine in detail the combined processes incorporated in the analysis tool such as the visual representation of the simulation results using interactive charts for further analysis or testing the static preservation of the UI components in the simulation when the network is loaded and its inputs are replaced.
 
 ### 3.2.1 Simulation results using interactive charts
 
