@@ -6,7 +6,7 @@ Testing the lightning network simulation tool was a key process to assert the pe
 2. **UI tests**. UI tests using the JUnit test framework.
 
 #### Manual tests
-3. **Case test**. Manual case test using Excel sheets to replicate cases.
+3. **Case tests**. Manual case test using Excel sheets to replicate cases.
 
 # 1 Unit Tests
 Unit testing involves breaking the lightning network simulator into sections and subjecting each piece to a series of tests. The 2 subjects to test are the analysis and simulation tool. 
