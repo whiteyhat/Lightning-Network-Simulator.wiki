@@ -1,7 +1,7 @@
 # Lightning Network Simulation #
 ![Screenshot](https://github.com/whiteyhat/Lightning-Network-Simulation/blob/master/Simulation/src/main/resources/Screenshots/screenshot.gif)
 
-This repository is a majors dissertation project for Aberystwyth University developed by Carlos Roldan ([car23@aber.ac.uk](mailto:car23@aber.ac.uk?cc=alg25@aber.ac.uk&subject=Lightning Network Simulator&)).
+This repository is a majors dissertation project for Aberystwyth University developed by Carlos Roldan.
 
 ## Current Status
 * Simulation tool: Stable ✅
