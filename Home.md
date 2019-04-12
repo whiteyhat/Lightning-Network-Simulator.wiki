@@ -3,10 +3,10 @@
 
 This repository is a majors dissertation project for Aberystwyth University. The aim of this project is educational.
 
-## Current state
+## Current Status
 
 * Simulation tool: Stable ✅
-* Analysis tool: In development
+* Analysis tool: Stable ✅
 
 ## How it works: ##
 
@@ -22,10 +22,21 @@ All the default networks have nodes well-connected. However, you can create a ne
 
 When a network is loaded. You can start the simulation by clicking Edit>Start and random nodes start to generate transactions along the network.
 
-## How to get started: ##
+## Get Started
+### Create a Lightning Network
 
-* Get the source code 
-* You can use the main folder as an Eclipse or IntelliJ IDEA workspace.
-* Build the maven projects
-* Run the GUI suite **com.carlos.lnsim.lnsim.GUI**
+1. Click **File>Create** to create a lightning network
+2. Type the number of Nodes
+3. Type the number of channels per node
+4. Click start to display a lightning network
 * If you do not get the simulation up and running please create an issue ticket. 
+
+### Load a Lightning Network
+1. Click **File>Load** to create a lightning network
+2. Select a network between the following options:
+ - Tiny (10 nodes)
+ - Small (25 nodes)
+ - Medium (50 nodes)
+ - Big (500 nodes)
+
+3. When a network is loaded. You can start the simulation by clicking **Edit>Start** and random nodes start to generate transactions along the network.
