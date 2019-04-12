@@ -76,7 +76,14 @@ Alternatively, I added labels for each task according to the nature of the task.
 
 Possible draft solutions where submitted by myself in the format of a pull request. Once a pull request was submitted and reviewed by me, in some cases, I could improve the solution by updating the pull request. 
 
+#### Issue opened in the repository when bug detection
+![Bug issue](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/0c2f2a4b883eb2e37ee7c2546c9c4c7952d8aaff/Simulation/src/main/resources/Screenshots/issue.png)
+
 Following this approach, I could unlock the potential of my git client within the project. As part of the Feature-Driven development, I had the base branch for the ultimate version of the lightning network simulator and on the other hand branches for each different feature subjected as commented before. This procedure brought a feature singularity in the development process to focus on each branch as a unit, and then, create a pull request once the feature was completed.
+
+#### Issue resolved as pull request referencing the bug and closing the issue
+![Issue solved](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/0c2f2a4b883eb2e37ee7c2546c9c4c7952d8aaff/Simulation/src/main/resources/Screenshots/solution.png)
+
 
 ### Sprints
 In GitHub Projects, I added six sprints for the agile development process. These six iterations were following an exponential strategic. The first sprints were relatively long in comparison with the latest ones, and after an iteration was complete, the next iteration was shorter. This approach grants me enough time, in the beginning, to focus on task completion and implement potential solution while focusing by the end on polishing details and perfecting the tool. 
