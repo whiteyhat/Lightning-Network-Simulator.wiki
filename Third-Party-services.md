@@ -17,6 +17,10 @@ Lightning Network Simulation uses dependencies for the visual representation of 
 
 * [GitHub](https://github.com/): A web-based hosting service for version control using Git.
 
-* [Marvel](https://marvelapp.com/): A web application tool to generate sketches and mockups for designer and developers.
+* [Travis CI](https://travis-ci.com/): A web continuous integration tool to test and deploy projects.
+
+* [Codacy](https://www.codacy.com/): A web application that automatically identifies issues through static code analysis.
+
+* [Codecov](https://codecov.io/): Web tool to Improve the code review workflow and quality by providing highly integrated tools to merge, archive, and compare coverage reports.
 
 * [Code2Flow](https://code2flow.com): Create pseudocode diagram in a very easy, scalable and quick way.
