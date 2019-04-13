@@ -2,6 +2,7 @@
 Lightning Network Simulation uses dependencies for the visual representation of the lightning network, image optimizer, testing, agile process development, graphs, JSON parser and text field placeholder:
 
 ## Dependencies list
+* [Apache Maven](https://maven.apache.org/): Software project management and comprehension tool. Based on the concept of a project object model (POM), Maven can manage a project's build, reporting and documentation from a central piece of information.
 
 * [Junit 4.12](https://junit.org/junit4/): JUnit is a simple framework to write repeatable tests. It is an instance of the xUnit architecture for unit testing frameworks.
 
