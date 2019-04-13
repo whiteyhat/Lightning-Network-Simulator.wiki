@@ -123,4 +123,8 @@ A UML Class Diagram was a helpful resource to develop the object-oriented develo
 NEEDS A TEXT DESCRIPTION OF THE RELATIONS IN THE UML CLASS DIAGRAM. THIS UML CLASS DIAGRAM IS TEMPORARY AS THE CODE IS SUBJECT TO A HEAVY REFACTORING PROCESS
 
 ![UML Use Case Diagram](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/master/Simulation/src/main/resources/Diagrams/UML-Use-Case-Diagram.png)
+NEEDS A TEXT DESCRIPTION OF THE RELATIONS IN THE UML CLASS DIAGRAM. THIS UML CLASS DIAGRAM IS TEMPORARY AS THE CODE IS SUBJECT TO A HEAVY REFACTORING PROCESS
+
+![UML Sequence Diagram](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulator/f804e72d5374f2d44aea4c40f6bee6c9df49a5ce/Simulation/src/main/resources/Diagrams/UML-Sequence-Diagram.png)
+NEEDS A TEXT DESCRIPTION OF THE RELATIONS IN THE UML CLASS DIAGRAM. THIS UML CLASS DIAGRAM IS TEMPORARY AS THE CODE IS SUBJECT TO A HEAVY REFACTORING PROCESS
 
