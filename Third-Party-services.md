@@ -22,6 +22,5 @@ Lightning Network Simulation uses dependencies for the visual representation of 
 
 * [Codacy](https://www.codacy.com/): A web application that automatically identifies issues through static code analysis.
 
-* [Codecov](https://codecov.io/): Web tool to Improve the code review workflow and quality by providing highly integrated tools to merge, archive, and compare coverage reports.
 
 * [Code2Flow](https://code2flow.com): Create pseudocode diagram in a very easy, scalable and quick way.
