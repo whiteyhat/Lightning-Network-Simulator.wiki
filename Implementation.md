@@ -114,7 +114,7 @@ Once the simulation has been successfully loaded and displayed on top of the sim
 
 Transactions are stored in a transaction buffer within a class in charge of the traffic generation and the routing mechanism to find optimum paths for transactions (TrafficGenerator.java). 
 
-The simulation components should be updating constantly according to the design specification. Therefore, to not affect the global performance of the program, I needed to create a thread object entity to support asynchronous tasks. An issue appeared when the GUI was continually updating, since the tools I was using to display visual elements for the lightning network simulator were relatively old (Swing), I had to manually remove all of the UI components and add them every time I wanted the simulation tool to graphically update the network.
+The simulation components should be updated constantly according to the design specification. Therefore, to not affect the global performance of the program, I needed to create a thread object entity to support asynchronous tasks. An issue appeared when the GUI was continually updating, since the tools I was using to display visual elements for the lightning network simulator were relatively old (Swing), I had to manually remove all of the UI components and add them every time I wanted the simulation tool to graphically update the network.
 
 ### 1.4 Routing transactions
 When transactions are loaded into a data structure from the traffic generator object, and there is no direct links found in the HashMap used to manage node paths. The routing mechanism iterate over the primary active channels from the sender nodes to fins the neighbour's nodes. Next, it checks the neighbour routes to find a path to the destination node iteratively. If any neighbour node has an active channel to the receiver node, it proceeds with the sanity checks. The sanity checks involve:
@@ -126,7 +126,12 @@ When transactions are loaded into a data structure from the traffic generator ob
 * **Hops**. This check serves to determine the shortest path between the sender node and the receiver node. More hops involve a higher probability to increase transaction costs. A well-connected node will offer convenient routes without involving many hops.
 * **Capacity**. This check serves to determine the availability of the path. If the transaction recipient is higher than the neighbour's channel capacity, the transaction fails, and a different routing alternative should be considered such as AMP.
 
+#### 1.4.1 Fitness Function
+![Starting the simulation pseudocode](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulator/master/Simulation/src/main/resources/Screenshots/Fitness-function-pseudocode.jpg)
+
 When routing transactions, the simulation tool is automatically and dynamically updated every time a transaction is successfully performed. Alternatively, details about how the transaction was routed are displayed in the terminal as part of good practice. The routing outputs were highly beneficial to understand the recursive method of how transactions are routed optimizing the first shortest path.
+
+The routing mechanism searches every channel a neighbour has, keeping track of the last channel searched to avoid a recursive infinite loop as displayed in the visual pseudocode diagram. The routing mechanism searches was a personal implementation based on the Dijkstra's shortest path algorithm but based for the lightning network needs.
 
 ![Routing outputs](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulator/f4d22c65e961d3546c5af0571d6714590742bd45/Simulation/src/main/resources/Screenshots/routing-outputs.png
 )
