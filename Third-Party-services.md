@@ -18,7 +18,7 @@ Lightning Network Simulation uses dependencies for the visual representation of 
 
 * [GitHub](https://github.com/): A web-based hosting service for version control using Git.
 
-* [Travis CI](https://travis-ci.com/): A web continuous integration tool to test and deploy projects.
+* [Snyk](https://snyk.io/): A developer-first solution that automates finding & fixing vulnerabilities in the used dependencies.
 
 * [Codacy](https://www.codacy.com/): A web application that automatically identifies issues through static code analysis.
 
