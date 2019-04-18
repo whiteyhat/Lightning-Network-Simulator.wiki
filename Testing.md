@@ -7,6 +7,7 @@ Testing the lightning network simulation tool was a key process to assert the pe
 
 #### Manual tests
 3. **Case tests**. Manual case test using Excel sheets to replicate cases.
+4. **Debugging as Manual Testing**. Using the debugging tools to reproduce internal procedural cases.
 
 # 1 Unit Tests
 Unit testing involves breaking the lightning network simulator into sections and subjecting each piece to a series of tests. The 2 subjects to test are the analysis and simulation tool. 
@@ -143,3 +144,10 @@ According to the design specification, representing the simulation results using
 
 ### 3.2.2 Static update when managing simulation inputs
 Updating the thee simulation inputs when the network is loaded and being displayed in the simulation tool takes place statically. The first time the network is displayed, each node is located in a random location within the simulation tool. Since updating requires to refresh the UI simulation components, the initial locations are maintained statically without affecting them when refreshed. 
+
+# 4 Debugging as Manual Testing
+# 4.1 Simulation tool
+## 4.1.1 Fitness function
+![Debugging as Manual Testing](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulator/master/Simulation/src/main/resources/Screenshots/debugging-as-manual-testing.png)
+
+
