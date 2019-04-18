@@ -126,6 +126,11 @@ When transactions are loaded into a data structure from the traffic generator ob
 * **Hops**. This check serves to determine the shortest path between the sender node and the receiver node. More hops involve a higher probability to increase transaction costs. A well-connected node will offer convenient routes without involving many hops.
 * **Capacity**. This check serves to determine the availability of the path. If the transaction recipient is higher than the neighbour's channel capacity, the transaction fails, and a different routing alternative should be considered such as AMP.
 
+When routing transactions, the simulation tool is automatically and dynamically updated every time a transaction is successfully performed. Alternatively, details about how the transaction was routed are displayed in the terminal as part of good practice. The routing outputs were highly beneficial to understand the recursive method of how transactions are routed optimizing the first shortest path.
+
+![Routing outputs](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulator/f4d22c65e961d3546c5af0571d6714590742bd45/Simulation/src/main/resources/Screenshots/routing-outputs.png
+)
+
 # 2 Analysis tool
 The analysis tool was considerably less challenging than the simulation tool. I should cover a minimum product viable to display the simulation results, export them in a network map and view them by making the use of provided charts. Consequently, I needed to transport the results in the network map using the network data model syntax, including the random generation seed. So when the network is loaded no new random inputs are generated, and there is some consistency to proceed further with the research of the routing mechanism to find optimum paths to deliver transactions.
 
