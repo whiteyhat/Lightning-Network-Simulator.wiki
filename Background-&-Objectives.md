@@ -74,7 +74,7 @@ Alternatively, I added labels for each task according to the nature of the task.
 * **Documentation**. Task from the analysis tool.
 * **Testing**. Task from the testing specifications.
 
-Possible draft solutions where submitted by myself in the format of a pull request. Once a pull request was submitted and reviewed by me, in some cases, I could improve the solution by updating the pull request. 
+Possible draft solutions were submitted by myself in the format of a pull request. Once a pull request was submitted and reviewed by me, in some cases, I could improve the solution by updating the pull request. 
 
 #### Issue opened in the repository when bug detection
 ![Bug issue](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulation/0c2f2a4b883eb2e37ee7c2546c9c4c7952d8aaff/Simulation/src/main/resources/Screenshots/issue.png)
@@ -116,3 +116,16 @@ Additionally, I added labels for each issue according to the nature of the bug. 
 * **Simulation**. Bug or issue from the simulation tool.
 * **Analysis**. Bug or issue from the analysis tool.
 
+### Third Party Applications
+I used third-party applications to improve the code coverage tests, automate finding & fixing vulnerabilities in the used dependencies, optimize images sizes without affecting the quality and to automate identifying new issues in an early stage and prevent Lightning Network Simulator to be affected.
+
+Using Codacy I had automatic code status checks on every pull request to improve my code quality standards.
+#### Automatic code coverage report
+![Report](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulator/f4d22c65e961d3546c5af0571d6714590742bd45/Simulation/src/main/resources/Screenshots/code-coverage-reported.png)
+
+#### Detailed code coverage report
+![Detailed report](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulator/f4d22c65e961d3546c5af0571d6714590742bd45/Simulation/src/main/resources/Screenshots/code-coverage-details.png)
+
+Codacy comes with a dashboard to keep track of the code quality status, issue resolution, code coverage tests among other essential features to deliver professional software.
+![Codacy dashboard](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulator/8f002525c7b04b39500f490ed47812f6431d3ae4/Simulation/src/main/resources/Screenshots/codacy-dasboard.png
+)
