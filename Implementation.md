@@ -133,6 +133,57 @@ When routing transactions, the simulation tool is automatically and dynamically 
 
 The routing mechanism searches every channel a neighbour has, keeping track of the last channel searched to avoid a recursive infinite loop as displayed in the visual pseudocode diagram. The routing mechanism searches was a personal implementation based on the Dijkstra's shortest path algorithm but based for the lightning network needs.
 
+#### Code for the fitness function
+```
+private Node searchPath(Node node, Node to, Load l, int r) {
+		boolean skip = false;
+		boolean ocurrence = false;
+		Node temp = new Node();
+
+		if (hops>0){
+			if (checkedPaths.contains(channel)){
+				skip = true;
+				invalidPath = true;
+				failedTransactions.add(new Transaction(node, Double.valueOf(r)));
+			}else {
+				// add last channel used in the list to no stop infinite recursion
+				checkedPaths.add(channel);
+			}
+		}
+
+		if (!invalidPath){
+			if (!skip){
+				// for each channel of selected node
+					for (Channel c : node.getChannels()) {
+
+						// receiver node from path route
+						temp = node.findNode(node, c.getTo(), l.getNodes());
+						channel = l.findChannel(channel, node.getId(), temp.getId());
+
+						// print the path
+						System.out.println("PATH: Node " + c.getFrom() + " - Node " + c.getTo());
+
+						// receiver node equal to destination
+						if (c.getTo() == to.getId()) {
+							node = node.findNode(node, c.getTo(), l.getNodes());
+							ocurrence = true;
+							fee = c.getFee();
+							break;
+						}
+					}
+				}
+			hops++;
+
+			//recursive call
+			if (!ocurrence)
+				node = searchPath(temp, to, l, r);
+			}
+
+		// force the node to be the found node
+		return node;
+	}
+```
+
 ![Routing outputs](https://raw.githubusercontent.com/whiteyhat/Lightning-Network-Simulator/f4d22c65e961d3546c5af0571d6714590742bd45/Simulation/src/main/resources/Screenshots/routing-outputs.png
 )
 
